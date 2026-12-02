@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "app": "MagentaTV / COSMOTE TV",
+  "checkpoint": "offline-package-research",
+  "package": {
+    "artifact": "magenta-tv-original.ipk",
+    "bytes": 16674734,
+    "sha256": "c02855ffa63bbc19bee1e16b7425a98b0983b46cb9c891b7c5207bce780e3877",
+    "control": {
+      "Package": "gr.cosmote.cosmotetv",
+      "Version": "1.35.5",
+      "Section": "misc",
+      "Architecture": "all"
+    },
+    "apps": [
+      {
+        "id": "gr.cosmote.cosmotetv",
+        "title": "MagentaTV",
+        "version": "1.35.5",
+        "type": "web",
+        "main": "index.html",
+        "vendor": "Telekom",
+        "resolution": "1920x1080"
+      }
+    ],
+    "regularFiles": 267,
+    "ncgMarkedFiles": 125,
+    "outerElfFiles": 0
+  },
+  "confirmed": [
+    "Substantial packaged TV frontend with named screens for activation, home, search, guide and settings. The executable HTML/JavaScript bodies are protected, so filenames are not proof of working routes or playback.",
+    "The exact retained package SHA256 matches the earlier source-bound audit.",
+    "No app was executed; no TV, account, media license or key service was contacted in this checkpoint."
+  ],
+  "rea": {
+    "archiveRoute": "Previous exact-artifact open_binary attempt retained and hash-bound.",
+    "result": "IPK/ar rejected by the REA archive provider; no successful REA application graph is claimed.",
+    "retainedResponseSha256": "d3de64dcb7d6f37b3961faffec4a7915a12357ed3cde013c46a69a2297dd1d54",
+    "evidenceId": null,
+    "fallback": "Our bounded standard-library ar/gzip/tar inventory, reproduced offline on the same bytes."
+  },
+  "ghidra": {
+    "status": "not-applicable-to-observed-outer-files",
+    "reason": "No native ELF header observed in this web package; protected JavaScript is not a native Ghidra target.",
+    "coverage": "Package layer only; no protected source recovery."
+  },
+  "limits": [
+    "No protected HTML/JavaScript was decrypted or executed.",
+    "Original UI, login, account persistence and video playback remain unverified.",
+    "Package protection is distinct from media DRM.",
+    "No claim of a complete port or a current latest store version."
+  ],
+  "nextAction": "Review an owner-authorized plaintext bootstrap or frontend artifact, then map actual platform calls and remote origin boundaries before any runtime or playback test.",
+  "privateEvidenceDirectory": "build/research",
+  "proprietaryCodeIncluded": false,
+  "createdAtUtc": "2026-12-02T22:14:36.332108+00:00"
+}
