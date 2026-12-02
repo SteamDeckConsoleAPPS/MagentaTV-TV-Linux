@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "app": "MagentaTV / COSMOTE TV",
-  "checkpoint": "offline-package-research",
+  "checkpoint": "original-welcome-and-empty-sign-in-view",
   "package": {
     "artifact": "magenta-tv-original.ipk",
     "bytes": 16674734,
@@ -28,30 +28,74 @@
     "outerElfFiles": 0
   },
   "confirmed": [
-    "Substantial packaged TV frontend with named screens for activation, home, search, guide and settings. The executable HTML/JavaScript bodies are protected, so filenames are not proof of working routes or playback.",
-    "The exact retained package SHA256 matches the earlier source-bound audit.",
-    "No app was executed; no TV, account, media license or key service was contacted in this checkpoint."
+    "The unchanged original frontend rendered its welcome on Linux in a sandboxed stock Electron44.8 host.",
+    "One normal Enter on the visible Login control opened the original cosmoteId view with empty email/password fields and a QR-login option.",
+    "Three unchanged normal anonymous configuration responses unblocked startup through exact local metadata routes.",
+    "The original SmartTVWebOS software frontend family was selected while Linux UA and explicit unavailable native-service replies were preserved.",
+    "No credentials were entered or submitted; no QR pairing, signed-in account, media license or playback was exercised."
   ],
   "rea": {
     "archiveRoute": "Previous exact-artifact open_binary attempt retained and hash-bound.",
     "result": "IPK/ar rejected by the REA archive provider; no successful REA application graph is claimed.",
     "retainedResponseSha256": "d3de64dcb7d6f37b3961faffec4a7915a12357ed3cde013c46a69a2297dd1d54",
     "evidenceId": null,
-    "fallback": "Our bounded standard-library ar/gzip/tar inventory, reproduced offline on the same bytes."
+    "fallback": "Our bounded standard-library ar/gzip/tar inventory, reproduced offline on the same bytes.",
+    "runtimeEvidenceIds": [
+      "ev_d31b9b795a4255b922f3e8ab06b0f2693d27be26aae2674f3e99944d39377f8c",
+      "ev_43b712c3eebcc7b33b9c3d96b534388db0bd1030723887093b7535d8846699d4"
+    ],
+    "staticEvidenceId": "ev_5857893c65d4d756364a6f8cf71c97ab8faf6d798f9df956d861fd19c9182a7a"
   },
   "ghidra": {
     "status": "not-applicable-to-observed-outer-files",
     "reason": "No native ELF header observed in this web package; protected JavaScript is not a native Ghidra target.",
-    "coverage": "Package layer only; no protected source recovery."
+    "coverage": "Observed package layer; no native target. Original frontend static/runtime analysis is separate."
   },
   "limits": [
-    "No protected HTML/JavaScript was decrypted or executed.",
-    "Original UI, login, account persistence and video playback remain unverified.",
-    "Package protection is distinct from media DRM.",
+    "Runtime evidence covers original welcome and one transition to the empty local sign-in view, not all menus or account authorization.",
+    "Original resources and captured configuration responses remain private; the included policy is not a standalone host.",
+    "Physical Steam Deck input, signed-in catalog, persistence and media DRM/playback/quality are unverified.",
+    "The SmartTVWebOS compatibility value identifies a software frontend family, not manufacturer hardware/security attestation.",
+    "A bare incomplete root request returned MissingDeviceAlias; exact source-shaped Linux alias returned InvalidDeviceAlias. Neither alone proves a DRM or certificate requirement.",
     "No claim of a complete port or a current latest store version."
   ],
-  "nextAction": "Review an owner-authorized plaintext bootstrap or frontend artifact, then map actual platform calls and remote origin boundaries before any runtime or playback test.",
+  "nextAction": "Integrate the narrow transport and authorized original-resource acquisition into a distributable host; then verify user-controlled authentication separately from player authorization.",
   "privateEvidenceDirectory": "build/research",
   "proprietaryCodeIncluded": false,
-  "createdAtUtc": "2026-12-02T22:14:36.332108+00:00"
+  "createdAtUtc": "2026-12-02T23:42:35.322097+00:00",
+  "runtime": {
+    "platform": "Linux x86_64",
+    "electronVersion": "44.8.0",
+    "logicalViewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "windowCapture": {
+      "width": 1280,
+      "height": 720
+    },
+    "sandbox": true,
+    "contextIsolation": true,
+    "webSecurity": true,
+    "nodeIntegration": false,
+    "originalHtmlAndJsUnchanged": true,
+    "copiedAccountProfile": false,
+    "manufacturerIdentitySupplied": false,
+    "nativeServices": "explicit-unavailable",
+    "welcomeRendered": true,
+    "signInViewRendered": true,
+    "accountAuthorized": false,
+    "playbackVerified": false,
+    "hardwareTestedSteamDeck": false
+  },
+  "tests": {
+    "metadataPolicy": {
+      "passed": 5,
+      "failed": 0
+    },
+    "archiveInventory": {
+      "passed": 3,
+      "failed": 0
+    }
+  }
 }

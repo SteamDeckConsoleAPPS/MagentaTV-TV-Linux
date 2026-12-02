@@ -1,34 +1,38 @@
 # MagentaTV / COSMOTE TV for Linux
 
-Source-bound interoperability research for a future Linux / Steam Deck TV-style application. This repository is a **research checkpoint**, not a working player or an installer.
+Interoperability work toward a TV-style Linux and Steam Deck application. The original MagentaTV welcome and Telekom ID sign-in form now render in a sandboxed Linux research host. This repository is a **UI checkpoint**, not an installer or a working video player.
 
-[Ελληνικά](README.el.md) · [Findings and next step](docs/FINDINGS.md) · [Machine-readable manifest](research/manifest.json)
+[Ελληνικά](README.el.md) · [Evidence and next steps](docs/FINDINGS.md) · [Manifest](research/manifest.json)
 
-## Confirmed artifact
+![Original MagentaTV welcome rendered on Linux](assets/screenshots/welcome-linux.png)
 
-| Property | Retained package |
-| --- | --- |
-| Application version | 1.35.5 |
-| Declared application type | web |
-| Regular files | 267 |
-| Files marked with NCG protection | 125 |
-| Native ELF files observed in outer package | 0 |
+## Verified progress
 
-Substantial packaged TV frontend with named screens for activation, home, search, guide and settings. The executable HTML/JavaScript bodies are protected, so filenames are not proof of working routes or playback.
+- The unchanged original frontend reaches its welcome screen, including the language, Telekom ID, activation and information controls.
+- One normal Enter action on **Login with Telekom ID** opens the original sign-in view with empty email/password fields and a QR-login option.
+- The host keeps Chromium sandboxing, context isolation and web security enabled. Native TV services return explicit unavailable results; no TV device identity or security capability is invented.
+- Three genuine anonymous configuration responses unblock startup through a narrowly scoped metadata transport. Their bodies are unchanged.
 
-## Reproduce the offline inventory
+The form was viewed without entering or submitting credentials. Account authorization, QR pairing, signed-in catalogs, video playback, media DRM and physical Steam Deck controls remain unverified.
 
-Requires Python 3; no third-party packages are needed. Supply your own original IPK. The scripts do not download packages, contact a TV, execute app code or decrypt protected members.
+## Included code
+
+The repository contains our offline IPK inventory tool, a tested exact-route metadata transport policy, documentation and the safe welcome screenshot. Original packages, recovered provider HTML/JavaScript, configuration responses, app credentials and browser profiles are excluded. The transport policy is not a standalone launcher and makes no network requests itself.
+
+Run the checks with Python 3 and a current Node.js release:
 
 ```sh
 python3 -m unittest discover -s tools -p 'test_*.py'
+node --test test/*.test.cjs
 python3 tools/inspect_ipk.py /path/to/your-original.ipk --output build/research
 ```
 
-Only selected app metadata, file inventory and hashes are produced. Raw research stays under the ignored `build/` directory. The repository includes our scripts, findings and hashes; it contains no proprietary app source, package, account data or keys.
+The inspected package is version **1.35.5**: 267 regular members, 125 with NCG application-file protection and no native ELF at the package layer. Application-file protection is separate from the DRM used for video.
 
-## Status
+## Next milestones
 
-UI loading, account sign-in, video playback, DRM compatibility and real Steam Deck behavior have **not** been established. The next step is a bounded review of an authorized plaintext entry artifact, followed by mapping the actual platform and player requirements. See the manifest for version and tooling limitations.
+1. Integrate the narrow transport into a distributable host using an authorized source of original frontend resources.
+2. Verify user-controlled sign-in, session persistence, remote navigation and signed-in menus.
+3. Implement and test the actual Linux player/DRM contract before making playback or quality claims.
 
-Our analysis scripts and documentation use the [MIT license](LICENSE). MagentaTV / COSMOTE TV and its service belong to their respective rightsholders. This is an independent project.
+Our code and documentation use the [MIT license](LICENSE). MagentaTV / COSMOTE TV and the service belong to their respective rightsholders. This is an independent project.
