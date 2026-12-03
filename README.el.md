@@ -36,3 +36,14 @@ python3 tools/inspect_ipk.py /path/to/your-original.ipk --output build/research
 3. Υλοποίηση και έλεγχος του πραγματικού player/DRM contract στο Linux πριν από ισχυρισμούς αναπαραγωγής ή ποιότητας.
 
 Δικός μας κώδικας και τεκμηρίωση: [MIT](LICENSE). Η υπηρεσία και τα εμπορικά σήματα ανήκουν στους αντίστοιχους δικαιούχους. Ανεξάρτητο project.
+
+<!-- screenshots:start -->
+
+## Εικόνες εφαρμογής
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/magenta-tv-welcome.png" alt="Η αυθεντική οθόνη υποδοχής του MagentaTV." width="480" /><br />Η αυθεντική οθόνη υποδοχής του MagentaTV.</td><td width="50%"><img src="docs/screenshots/magenta-tv-login-empty.png" alt="Η αυθεντική φόρμα σύνδεσης Telekom ID με κενά πεδία, χωρίς εμφανιζόμενο QR." width="480" /><br />Η αυθεντική φόρμα σύνδεσης Telekom ID με κενά πεδία, χωρίς εμφανιζόμενο QR.</td></tr>
+</table>
+
+<!-- screenshots:end -->
+

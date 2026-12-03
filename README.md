@@ -36,3 +36,14 @@ The inspected package is version **1.35.5**: 267 regular members, 125 with NCG a
 3. Implement and test the actual Linux player/DRM contract before making playback or quality claims.
 
 Our code and documentation use the [MIT license](LICENSE). MagentaTV / COSMOTE TV and the service belong to their respective rightsholders. This is an independent project.
+
+<!-- screenshots:start -->
+
+## Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/magenta-tv-welcome.png" alt="Original MagentaTV welcome screen." width="480" /><br />Original MagentaTV welcome screen.</td><td width="50%"><img src="docs/screenshots/magenta-tv-login-empty.png" alt="Original Telekom ID sign-in form with empty fields; no QR code is displayed." width="480" /><br />Original Telekom ID sign-in form with empty fields; no QR code is displayed.</td></tr>
+</table>
+
+<!-- screenshots:end -->
+
