@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "milestone": "linux-native-playback-and-repeated-channel-switching",
+  "frontendVersion": "1.35.5",
+  "verified": {
+    "userConfirmedPictureAndSound": true,
+    "measuredVideoWidth": 1920,
+    "measuredVideoHeight": 1080,
+    "readyState": 4,
+    "mediaError": 0,
+    "increasingDecodedFrames": true,
+    "successfulControlledChannelTransitions": 5,
+    "windowResizeAndF11": true,
+    "sandboxEnabled": true,
+    "nativeWidevine": true
+  },
+  "notVerified": ["all-channels", "all-on-demand-titles", "4K", "physical-Steam-Deck", "fresh-portable-installation"],
+  "packaging": "source-research-checkpoint-no-AppImage-or-stable-release",
+  "providerResourcesIncluded": false,
+  "runtimeOrCdmBinariesIncluded": false,
+  "accountDataOrProfilesIncluded": false,
+  "rawDiagnosticsIncluded": false
+}

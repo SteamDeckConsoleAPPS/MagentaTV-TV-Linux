@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "node": { "tests": 103, "passed": 103, "failed": 0, "skipped": 0, "externalAuthorizedFrontendUsedReadOnly": true },
+  "pythonArchive": { "tests": 3, "passed": 3, "failed": 0 },
+  "syntax": { "javascriptFilesChecked": 51, "failures": 0 },
+  "portablePreparation": { "privateConfiguration": true, "freshPrivateDirectories": true, "runtimeAndSandboxPins": true, "accountProfileCopied": false, "runtimeLaunched": false },
+  "originalOperationalSource": { "filesRecheckedUnchanged": 42 },
+  "limitations": ["Fresh portable live playback was not launched", "Anonymous bootstrap acquisition was tested with synthetic responses", "Without an external authorized frontend the resource integration test skips explicitly", "Green offline tests do not establish stable release readiness"]
+}

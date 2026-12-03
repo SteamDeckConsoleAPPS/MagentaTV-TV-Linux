@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "baseline": "working-v3-owned-source-2026-12-03",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sourceSha256": "4b4d60e0f01e4ded599769c49c38f1e9c76b20f384000c7bdc117fa3a4f1aee5",
+      "sourceBytes": 1090
+    },
+    {
+      "path": "src/public-metadata-transport.cjs",
+      "sourceSha256": "ee3509a837df5647806c1cd090c9b31e7693b15870620e764133d932fa707400",
+      "sourceBytes": 3203
+    },
+    {
+      "path": "test/public-metadata-transport.test.cjs",
+      "sourceSha256": "e1c14214182521def53167db88807adb5e8b3a2159857c593d52447d804050eb",
+      "sourceBytes": 3686
+    },
+    {
+      "path": "tools/inspect_ipk.py",
+      "sourceSha256": "e5544e41f35ae5e0cff2281b847f3dd04faaad7d02650732c28a82b6aec5e7b1",
+      "sourceBytes": 6162
+    },
+    {
+      "path": "tools/test_inspect_ipk.py",
+      "sourceSha256": "c31d0c46e5aa44cc0502833f6b151e5ce4ea36e6232c9651d2f96b40f0489934",
+      "sourceBytes": 2403
+    },
+    {
+      "path": "research/interactive-host-v3/preload.cjs",
+      "sourceSha256": "1e59e8785cbe538115f34b3f24c224369598c8325ff30e68608ee09e2f45968d",
+      "sourceBytes": 11675
+    },
+    {
+      "path": "research/interactive-host-v3/concurrency-policy.cjs",
+      "sourceSha256": "ef08e23b1ea4c98115cf112c9cf7e2acf433807aab7ceea79deff4471df32c55",
+      "sourceBytes": 6031
+    },
+    {
+      "path": "research/interactive-host-v3/playback-policy.test.cjs",
+      "sourceSha256": "60b4bf14ffbac33694dbc7678381842a62142fd92fbca52e8868f5c5915282b4",
+      "sourceBytes": 13345
+    },
+    {
+      "path": "research/interactive-host-v3/auth-policy.cjs",
+      "sourceSha256": "823680bc2df201f5ddf23d78a50a7aeb4b9e057b76575c135aca9396267a29c9",
+      "sourceBytes": 8798
+    },
+    {
+      "path": "research/interactive-host-v3/main.cjs",
+      "sourceSha256": "8eaa6ee29a68fd2c768d6d52bcb0e0fddacec99602fb87df5a3c9de58c3751ef",
+      "sourceBytes": 20486
+    },
+    {
+      "path": "research/interactive-host-v3/linux-player-source.cjs",
+      "sourceSha256": "05b4e20229a0fad7f1be598e5f5c22ef9e6583b8c8746fd52a0be11931ba53f9",
+      "sourceBytes": 3167
+    },
+    {
+      "path": "research/interactive-host-v3/owned-uri-compat.js",
+      "sourceSha256": "3b65ecd0df7264c6ddb30acfe4762ea78aff93424c3d86975a1adb83bf7375c6",
+      "sourceBytes": 1514
+    },
+    {
+      "path": "research/interactive-host-v3/playback-preload.cjs",
+      "sourceSha256": "678d2ab4bd9cba567f967616185de6f896479d27f972b63f6aa2f4fe988c1a58",
+      "sourceBytes": 2563
+    },
+    {
+      "path": "research/interactive-host-v3/playback-session-policy.test.cjs",
+      "sourceSha256": "5e1db565cd66823254f6339ec25b6a5e5f0b6f2ac4da11115a5a32337346e135",
+      "sourceBytes": 3807
+    },
+    {
+      "path": "research/interactive-host-v3/supervise.test.cjs",
+      "sourceSha256": "1a034d249acfcfe4aa0b5f5ccfd07357778211215638a259254398729a205d54",
+      "sourceBytes": 3445
+    },
+    {
+      "path": "research/interactive-host-v3/playback-runtime.test.cjs",
+      "sourceSha256": "c87d005299527582e2ea66f4090a6b24ccbd3de3b8b31e5a5d1c066c5fc9000e",
+      "sourceBytes": 8258
+    },
+    {
+      "path": "research/interactive-host-v3/index-adapter.cjs",
+      "sourceSha256": "4d1c415209dc98183b6fd2a4117fc3bcd99daa0f0388b309d4f87d7429953ddf",
+      "sourceBytes": 1052
+    },
+    {
+      "path": "research/interactive-host-v3/profile-guard.cjs",
+      "sourceSha256": "b5a0cdb368c3e57c87bb2a593a4b8ac6d14333c325ddceebace5fff97e285e90",
+      "sourceBytes": 1809
+    },
+    {
+      "path": "research/interactive-host-v3/profile-guard.test.cjs",
+      "sourceSha256": "213ef7d1a83e94f2280d261ab2c36cf055130c42971ec7241d3989a5f2bc8eb9",
+      "sourceBytes": 2770
+    },
+    {
+      "path": "research/interactive-host-v3/private-qa.cjs",
+      "sourceSha256": "d0942f4cc5030fb9b516f8309c8175b0edfa8ed6300890e8f8448ede435d54d5",
+      "sourceBytes": 2793
+    },
+    {
+      "path": "research/interactive-host-v3/linux-instance.cjs",
+      "sourceSha256": "b5e4db97da2dcb6852e4ea0a6ab2712446d82955309c054bfef8b97a9582e2cd",
+      "sourceBytes": 1246
+    },
+    {
+      "path": "research/interactive-host-v3/start.cjs",
+      "sourceSha256": "f21e6c6bea94c565ddabec28f3275f8e1696f93ec99c69c14029dd6542d0d858",
+      "sourceBytes": 879
+    },
+    {
+      "path": "research/interactive-host-v3/release-on-close.cjs",
+      "sourceSha256": "52b1961b30cf293bf0c5b7b7c8d49c4097689257d890d18b69f3634a491c1a73",
+      "sourceBytes": 1073
+    },
+    {
+      "path": "research/interactive-host-v3/auth-shape.cjs",
+      "sourceSha256": "11c0c47bf83532bbb40000c6f47bef82072286da849f5e8b62884ecdf51130ac",
+      "sourceBytes": 2536
+    },
+    {
+      "path": "research/interactive-host-v3/playback-session-policy.cjs",
+      "sourceSha256": "c5c5f0c2b6618c46a57e3a728b140f3609716d32e3596a46a987d2ece94474ae",
+      "sourceBytes": 1603
+    },
+    {
+      "path": "research/interactive-host-v3/playback-transport.test.cjs",
+      "sourceSha256": "7a74b457889a7702d731ecb357c33b461165765c4512e9fa924f4f6194da47f5",
+      "sourceBytes": 4358
+    },
+    {
+      "path": "research/interactive-host-v3/window-layout.cjs",
+      "sourceSha256": "3b8ed3272bb379803095e9c46f72be93f1843af2de2528bac2680894e789ed08",
+      "sourceBytes": 2112
+    },
+    {
+      "path": "research/interactive-host-v3/linux-player-source.test.cjs",
+      "sourceSha256": "d88b1653731b2ade7be4c918597c660092485bd102ce3a0b6bdb397561ecc777",
+      "sourceBytes": 1846
+    },
+    {
+      "path": "research/interactive-host-v3/session-fetch.cjs",
+      "sourceSha256": "f1f7370bb3da8140531ed7916ab4f9de1b93f2980419c067040e4e33f6d08af2",
+      "sourceBytes": 3021
+    },
+    {
+      "path": "research/interactive-host-v3/release-on-close.test.cjs",
+      "sourceSha256": "c0eb987debbad36ee89f190254be4ba5e2fe941361f76af08e9d1ae9b0043021",
+      "sourceBytes": 1991
+    },
+    {
+      "path": "research/interactive-host-v3/supervise.cjs",
+      "sourceSha256": "79de6772cf0a3b681796fdeecf676a370a300aba585b01695501fd08efeb4a0f",
+      "sourceBytes": 5354
+    },
+    {
+      "path": "research/interactive-host-v3/window-layout.test.cjs",
+      "sourceSha256": "325e14be9a71d0890eb58ed65d29af586b93d0c134542698608e223a4cddc7a5",
+      "sourceBytes": 3800
+    },
+    {
+      "path": "research/interactive-host-v3/eme-observer.cjs",
+      "sourceSha256": "242f4c2fa3faf1876e3cdd89c24f770786791453fc5e9613ce668958908ed0f9",
+      "sourceBytes": 5364
+    },
+    {
+      "path": "research/interactive-host-v3/playback-runtime.cjs",
+      "sourceSha256": "099a4eb5db8a87f826c6c003a0b553e340596db351af90fc88e6159b64ebd46f",
+      "sourceBytes": 8830
+    },
+    {
+      "path": "research/interactive-host-v3/linux-instance.test.cjs",
+      "sourceSha256": "bde1c93e29a5508f31ebefeffa81fc90cb13c816606c594ae23f0fb48c54189e",
+      "sourceBytes": 1029
+    },
+    {
+      "path": "research/interactive-host-v3/concurrency-policy.test.cjs",
+      "sourceSha256": "3d44342800d530634d615a1272d6b591df6b4a3297d8c20c1ace2bc35653aead",
+      "sourceBytes": 4588
+    },
+    {
+      "path": "research/interactive-host-v3/package.json",
+      "sourceSha256": "c83c24c14d68ad0ad09c73e216aa5a09ebd53922fabc3c4bf17e35415bbc781d",
+      "sourceBytes": 35
+    },
+    {
+      "path": "research/interactive-host-v3/auth-transport.cjs",
+      "sourceSha256": "d9761b45603348eb105fd59c738d5af0ffcd4d43b839eb484be4c816a0815a2a",
+      "sourceBytes": 3834
+    },
+    {
+      "path": "research/interactive-host-v3/eme-observer.test.cjs",
+      "sourceSha256": "cce9c61593899cf0b0efa574a4fcc366edfff5273b883d56f3cdd8bc95403de5",
+      "sourceBytes": 2511
+    },
+    {
+      "path": "research/interactive-host-v3/report-writer.cjs",
+      "sourceSha256": "02b8d7c5cc85e3d4af702b9975460e48d6c313982de4d87e770dc23c4a3501aa",
+      "sourceBytes": 1027
+    },
+    {
+      "path": "research/interactive-host-v3/playback-transport.cjs",
+      "sourceSha256": "443703be6bab83657a1f48cfd945a27dd52274a5c88b6a668f236b3ca4631096",
+      "sourceBytes": 4764
+    },
+    {
+      "path": "research/interactive-host-v3/playback-policy.cjs",
+      "sourceSha256": "19d52d525e6d41b6b9707f0dc26a55d7a8a69961be28bbb0c20686f9f4a8389e",
+      "sourceBytes": 10379
+    }
+  ]
+}

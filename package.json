@@ -1,0 +1,13 @@
+{
+  "name": "magenta-tv-linux",
+  "version": "0.2.0-research.1",
+  "private": true,
+  "description": "MagentaTV / COSMOTE TV interoperability client for Linux and Steam Deck",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test research/interactive-host-v3/*.test.cjs test/*.test.cjs tools/*.test.cjs",
+    "test:archive": "python3 -m unittest discover -s tools -p 'test_*.py'",
+    "start": "node research/interactive-host-v3/start.cjs"
+  }
+}

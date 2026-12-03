@@ -1,6 +1,15 @@
+node_modules/
 build/
 private/
-node_modules/
+.local/
+**/run-*/
+**/chromium/
+**/profile/
+**/live-launch.json
+**/launch-failure.json
+**/local.json
+**/qa-command.json
+**/qa-result.json
 __pycache__/
 *.pyc
 *.ipk
