@@ -1,13 +1,21 @@
 {
-  "name": "magenta-tv-linux",
-  "version": "0.2.0-research.1",
+  "name": "magentatv-tv-linux",
+  "version": "0.1.0-preview.1",
   "private": true,
-  "description": "MagentaTV / COSMOTE TV interoperability client for Linux and Steam Deck",
+  "description": "Original MagentaTV television interface in an independent Linux host",
+  "main": "src/main.cjs",
   "license": "MIT",
-  "engines": { "node": ">=20" },
   "scripts": {
-    "test": "node --test research/interactive-host-v3/*.test.cjs test/*.test.cjs tools/*.test.cjs",
-    "test:archive": "python3 -m unittest discover -s tools -p 'test_*.py'",
-    "start": "node research/interactive-host-v3/start.cjs"
+    "start": "node scripts/run.cjs",
+    "check": "node src/main.cjs --check",
+    "test": "node --test src/*.test.cjs test/*.test.cjs packaging/test/*.test.cjs",
+    "test:packaging": "node --test packaging/test/*.test.cjs",
+    "build:appimage": "bash packaging/build-appimage.sh"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "electron": "git+https://github.com/castlabs/electron-releases.git#v44.10.1+wvcus"
   }
 }

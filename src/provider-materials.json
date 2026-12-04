@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": 1,
+  "frontend": {
+    "filename": "MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz",
+    "sha256": "187dd0a791d0450f729fa6759fbc439aa69ba6026e40a69d0af37be4d323c82f",
+    "bytes": 12920648,
+    "unpackedBytes": 19107228,
+    "files": [
+      {
+        "path": "122805615734718373_39021355_115x115_webos.png",
+        "bytes": 4521,
+        "sha256": "0a5e3a8d6caef30936c345c5ddb59129dcbfbebeee85e4a93cd2c3916b7ef055"
+      },
+      {
+        "path": "122805615762218440_39021355_192x192_webos.png",
+        "bytes": 6871,
+        "sha256": "9d39678bf5714b56da68cb93db4c7d1071d71c7c66b1ec0967b3d1e41edf45c5"
+      },
+      {
+        "path": "122805615799686455_splash.png",
+        "bytes": 1260293,
+        "sha256": "4a125555078d512d1986102acf998f853741c8fd6fcabe6432e2734feacad418"
+      },
+      {
+        "path": "122805615832624665_1920x1080.png",
+        "bytes": 27333,
+        "sha256": "0e84dc7b4e21460d58366a249d7ae17a06eccddcdd63cbdd9f55713c20c042fb"
+      },
+      {
+        "path": "app/components/activation/activationCosmoteId.html",
+        "bytes": 10942,
+        "sha256": "534a4f2c3ceb10e5e455b0413849532da82795c0f536fe8aa111272bae6f4ee8"
+      },
+      {
+        "path": "app/components/channels/channels.html",
+        "bytes": 4121,
+        "sha256": "53a6eca309a9b4511bad3c1b6e2bde926694228f70315904f1897d20b99ca537"
+      },
+      {
+        "path": "app/components/details/seriesDetails/seriesDetails.html",
+        "bytes": 10717,
+        "sha256": "8f7e7ebbbc006ace3d5dbd1be0fe192ef64de59453e88bb2f27cb33221cdbd23"
+      },
+      {
+        "path": "app/components/details/vodDetails/vodDetails.html",
+        "bytes": 11131,
+        "sha256": "e07f748f23c6ab1fe74e45039843deddec0b1d7febc74b1bb921dbe1a9a25c0b"
+      },
+      {
+        "path": "app/components/details/vodDetailsPlayer/vodDetailsPlayer.html",
+        "bytes": 5884,
+        "sha256": "9411d34a9005c5d352365c6a6556bd271bf27a89094c521f6e757e2c737b740b"
+      },
+      {
+        "path": "app/components/firstLogin/firstLogin.html",
+        "bytes": 1266,
+        "sha256": "72fe11875b7f77d884f92319fbe0399f7512d12341f4bbf7053db52bb16162a4"
+      },
+      {
+        "path": "app/components/firstLogin/miniOnboarding/miniOnboarding.html",
+        "bytes": 1891,
+        "sha256": "72e2f527db58f7075628263a2e07205d9e0da44cbbb1157fdceb9dc5b889d37f"
+      },
+      {
+        "path": "app/components/firstLogin/selectInformation.html",
+        "bytes": 2293,
+        "sha256": "e48d25d20f70005b0152326caab2a9c17753e6c3d1f60f8561e3e7ab28263d74"
+      },
+      {
+        "path": "app/components/firstLogin/selectInterests.html",
+        "bytes": 2448,
+        "sha256": "5407836aab46f3ca75a9fac77eedd496fc54ca1d8b50ff515e42daca0f4ae7e3"
+      },
+      {
+        "path": "app/components/firstLogin/selectMarketing.html",
+        "bytes": 2299,
+        "sha256": "6c67d242d96ab5043f5225f7fc0927144ba158c2ad8185d646385d544af1585b"
+      },
+      {
+        "path": "app/components/firstLogin/selectPR.html",
+        "bytes": 1677,
+        "sha256": "34a1d1eba234a3ae5f7426a4758b759489d8648b4312d4e84f13f4e990b8441c"
+      },
+      {
+        "path": "app/components/firstLogin/selectPersonalized.html",
+        "bytes": 2332,
+        "sha256": "2f953c908979cec6898ae97b5c7ec1ed552c7b301a74fccf874e3de964347569"
+      },
+      {
+        "path": "app/components/firstLogin/selectPrivacy.html",
+        "bytes": 2277,
+        "sha256": "76e9b8bff1b6f8189c6fa10e63ae64cb804df6de13b4771cd2eb5850978a4904"
+      },
+      {
+        "path": "app/components/firstLogin/setupProfile.html",
+        "bytes": 789,
+        "sha256": "2ccddcf844a54c5ea5cbc3b5930455098188c7bdf45d8c3a328217f1d7aa5faa"
+      },
+      {
+        "path": "app/components/home/carousel/carousel.html",
+        "bytes": 5615,
+        "sha256": "665742a3e86e23b707859eacf94af7c4f0a6af7d286515f377bc7b6b253d7378"
+      },
+      {
+        "path": "app/components/home/carousel-Hero-Style-I/carouselHeroStyleI.html",
+        "bytes": 5169,
+        "sha256": "a25458d1b1931a694cccbf337cdf54e042268840301891b057650864a505b452"
+      },
+      {
+        "path": "app/components/home/home.html",
+        "bytes": 3473,
+        "sha256": "1ae98ff1686b9190c5f76a0dd98e0c1b33000955c711aa259c664125d9620e41"
+      },
+      {
+        "path": "app/components/login/cosmoteId/cosmoteId.html",
+        "bytes": 4802,
+        "sha256": "30996a5a42e7e29a9003bebd8210541556a133b9b2409c58e7f3bfda37a0e25b"
+      },
+      {
+        "path": "app/components/login/cosmoteId/qrLogin.html",
+        "bytes": 1485,
+        "sha256": "8914b64f554868b9a1a8954e7c6cffa93f70dcd1d50feb596a2fe7a588c4cc55"
+      },
+      {
+        "path": "app/components/login/welcomeScreen/welcomeScreen.html",
+        "bytes": 3202,
+        "sha256": "aa8ec3ab8003f2ce6dab8dc7d37e9d67417522f9fc7cdd03621551371cc7add7"
+      },
+      {
+        "path": "app/components/modals/continousPlayout/continousPlayout.html",
+        "bytes": 779,
+        "sha256": "510579c18faf7a8d74bcd8a533a8c153511326cbc630a9d523644f27582d0a9e"
+      },
+      {
+        "path": "app/components/modals/editFavoriteChannels/changeFavoritesOrder/changeFavoritesOrder.html",
+        "bytes": 3032,
+        "sha256": "63ac878252036d076254dd359b2582f1e25d20c48c66b95203048c61cd94ee40"
+      },
+      {
+        "path": "app/components/modals/editFavoriteChannels/editFavoriteChannels.html",
+        "bytes": 4493,
+        "sha256": "ee9c5e6fb93bf3b8f3ad3e07c8c19cb813f3b2a7b6d6c4840d9b0dd8cacbc3ac"
+      },
+      {
+        "path": "app/components/modals/filters/filters.html",
+        "bytes": 972,
+        "sha256": "9a8950794984fce5073f6d915a3874796ce3f2cf73614206fef734c25341a523"
+      },
+      {
+        "path": "app/components/modals/generalMoreInfo/generalMoreInfo.html",
+        "bytes": 411,
+        "sha256": "360d9e240160df0c1dabde6916b79c17fe686eeec3210c732d761dc57d00a9f5"
+      },
+      {
+        "path": "app/components/modals/helpDetails/helpDetails.html",
+        "bytes": 1353,
+        "sha256": "7f5b4f14fd592af40ff6b5d5d2181346e68162c8ad654d176c85b79757b8ab0e"
+      },
+      {
+        "path": "app/components/modals/messages/messages.html",
+        "bytes": 3757,
+        "sha256": "2f626f36d661f4bea639a5f0b125d2e0093199188703d8680591811b51e8b4d2"
+      },
+      {
+        "path": "app/components/modals/messages/newsInfo.html",
+        "bytes": 1181,
+        "sha256": "4e20d27e7ebcf47bb56e4f966715494a3fdb6f69c1db3e9a06e45984d5571bed"
+      },
+      {
+        "path": "app/components/modals/messages/parent.html",
+        "bytes": 616,
+        "sha256": "ce8e6358d45f1e9ae9d56d46084136f5c0249e8e241cda30dee029c7d491900b"
+      },
+      {
+        "path": "app/components/modals/messagesConsent/messagesConsent.html",
+        "bytes": 2119,
+        "sha256": "f1f180f1614d1e3aeab6df6510f7e686c14bf8cfd2ca2dc66cdf5eb2a4a696b7"
+      },
+      {
+        "path": "app/components/modals/newsConsent/newsConsent.html",
+        "bytes": 2446,
+        "sha256": "3a8eb69ee06ef2f463f1d9fe9465b4bb5a4a70873e509c40b733292714467ffa"
+      },
+      {
+        "path": "app/components/modals/noSubscriptions/noSubscriptions.html",
+        "bytes": 903,
+        "sha256": "c6093501788b6b54e77696f452a9fe9238e16a507f2a876c6863920341090e1e"
+      },
+      {
+        "path": "app/components/modals/oscarsDetails/oscarsDetails.html",
+        "bytes": 2752,
+        "sha256": "18b4950917e154115705e3e9f7fdcac6cddf0d8f4a3d78b5f87dbd5c920952e4"
+      },
+      {
+        "path": "app/components/modals/pin/pinModal.html",
+        "bytes": 7568,
+        "sha256": "166acf1073e7b0163fba422e714d3ac3ecbf47553d8d3a610bc79651962e4414"
+      },
+      {
+        "path": "app/components/modals/pin/pinModalSecondary.html",
+        "bytes": 5832,
+        "sha256": "50c42ba6936675b66294f045be52cc245a46e474326cf0861e6f124043b6314b"
+      },
+      {
+        "path": "app/components/modals/pin/validation/cosmoteId/cosmoteValidation.html",
+        "bytes": 2642,
+        "sha256": "17dd3a861bd1c8bea8259835470ce5577f03aab1fd008e86c37c13aa8e1c94be"
+      },
+      {
+        "path": "app/components/modals/productSelection/productSelection.html",
+        "bytes": 2365,
+        "sha256": "a6558bbb0386138ab95c6f3a6673e973d8b49e2722b64be629be26ebfab75dbd"
+      },
+      {
+        "path": "app/components/modals/profilePinChange/profilePinChange.html",
+        "bytes": 1692,
+        "sha256": "45027be584780da797d7f44f2ecfae7e5cfbe98a3c3f897830e8c2e66526927f"
+      },
+      {
+        "path": "app/components/modals/rent/rent.html",
+        "bytes": 2197,
+        "sha256": "c7df627ee50f0dce9a0c948c3f277a2dae6fc88ee26a753f22d081e2dcc19d8f"
+      },
+      {
+        "path": "app/components/modals/rentalLimit/rentalLimit.html",
+        "bytes": 3315,
+        "sha256": "17a3d950361dfd1d2635cbb0d206422e449a945ecdda5a34a184eca9250e4027"
+      },
+      {
+        "path": "app/components/modals/replaceDevice/replaceDevice.html",
+        "bytes": 2037,
+        "sha256": "4f311f89ec8bc9df6828114fa92ba7e846fcd71f18d6413a58780237bfb6e1ce"
+      },
+      {
+        "path": "app/components/modals/synopsis/synopsis.html",
+        "bytes": 4859,
+        "sha256": "2886e08e8142db6252f9955d23114e16fb6e07903b87053444a9cf64dd09a1a1"
+      },
+      {
+        "path": "app/components/modals/trackersConsent/trackersConsent.html",
+        "bytes": 2391,
+        "sha256": "8cbb28e3944fde8e8d1276356c8bd5979efeac3ac2dcf034b6d78392f43e3bcb"
+      },
+      {
+        "path": "app/components/modals/trackersMoreInfo/trackersMoreInfo.html",
+        "bytes": 408,
+        "sha256": "049b65492b30b8dc28b7c702e990cee16c542e1f9102508972eefc0d15721ae5"
+      },
+      {
+        "path": "app/components/modals/trailers/trailers.html",
+        "bytes": 1603,
+        "sha256": "c068b1e6e85e7d4cbfabdd00227e935928acb06a4f5151741ec0b5a256ddf6dd"
+      },
+      {
+        "path": "app/components/modals/warning/warningModal.html",
+        "bytes": 1359,
+        "sha256": "7397367479d282431f5a0f575b56854fca8d5327153a3006315fc08ed140065f"
+      },
+      {
+        "path": "app/components/modals/waterfallList/waterfallList.html",
+        "bytes": 3138,
+        "sha256": "7e125fb3003b48e5da6fb0731d27353d1c529974122686976c7746e740699fcd"
+      },
+      {
+        "path": "app/components/overlayButtons/overlayButtons.html",
+        "bytes": 563,
+        "sha256": "91d07e02c240c1700d5777795d2805e022b2f18a045af1d9f964a300c922a5b3"
+      },
+      {
+        "path": "app/components/overlayButtons/overlayButtonsLarge.html",
+        "bytes": 594,
+        "sha256": "3a45475ccbadefc8f7cdcd0154f51bde17d4ac8fbee5aaf41709ae827483bcf5"
+      },
+      {
+        "path": "app/components/overlayButtons/overlayPlayerButtons.html",
+        "bytes": 717,
+        "sha256": "6cb0bf43010cf4adcbcb0a177fd16007843b2d7cde1fa66a9ccf8f198bf31c78"
+      },
+      {
+        "path": "app/components/players/controls/livetv/livetvControls.html",
+        "bytes": 14813,
+        "sha256": "28f3d1a84e9c977132232e9370d26e6a1cb04a1e8e03ef2d0f043d2dac24d61c"
+      },
+      {
+        "path": "app/components/players/controls/settings/videoSettings.html",
+        "bytes": 5147,
+        "sha256": "6b099ed14ec68abd960256539e04e461aadfb5a5e6445e58846ea3ea226656e1"
+      },
+      {
+        "path": "app/components/players/controls/vod/vodControls.html",
+        "bytes": 22958,
+        "sha256": "f1eee94410d5bfd1804c87d48c545d71bfe3f30062b0ed60dae2879fdb02ca26"
+      },
+      {
+        "path": "app/components/players/shaka/player.html",
+        "bytes": 1243,
+        "sha256": "97436f8bd8a9f293a53f9602dc610fe206d836df5390918ff8177cce34a26709"
+      },
+      {
+        "path": "app/components/profile/createProfile/createProfile.html",
+        "bytes": 857,
+        "sha256": "c4f608eaf84d58d10585a6c7c97b60ceb1d71b2acc278f69b7e3e414e396e498"
+      },
+      {
+        "path": "app/components/profile/createProfile/enterProfileName.html",
+        "bytes": 2778,
+        "sha256": "c4dfd2166a7a4edaf6e75076c4b8fe89cd6bb29933187022e046d730f3ab38e8"
+      },
+      {
+        "path": "app/components/profile/createProfile/selectAvatar.html",
+        "bytes": 2691,
+        "sha256": "417d47ab2571f54db83be699cb6cb345b520ef1ff482290cd5d11f4728a5c212"
+      },
+      {
+        "path": "app/components/profile/manageProfile/manageProfile.html",
+        "bytes": 4244,
+        "sha256": "f339613092a7094220963eba6dbfa26882852780245b418947272a6f6c89877c"
+      },
+      {
+        "path": "app/components/profile/myWatchlist/myWatchlist.html",
+        "bytes": 2888,
+        "sha256": "4f9ccc5bc2d46d4c6e3d15cb749f9cbe922d3b9ad2fd10b63c316a61cf34d3b1"
+      },
+      {
+        "path": "app/components/profile/profileSelection/profileSelection.html",
+        "bytes": 3105,
+        "sha256": "abfdd364342e2cad879369c658564477cce43fd944bfca5737300f27bbeec195"
+      },
+      {
+        "path": "app/components/profile/rentalHistory/rentalHistory.html",
+        "bytes": 6187,
+        "sha256": "dcae7e8c64222627960a7eb7854f3830fb5f7406ebf27e9c743b5d296c375d15"
+      },
+      {
+        "path": "app/components/profile/selectChannels/selectChannels.html",
+        "bytes": 4031,
+        "sha256": "33f8a1e64ccf1dfc9b8ddd2fea358acde8b89579e631d1ad97369d59c31adf58"
+      },
+      {
+        "path": "app/components/recommendationsSearch/recommendationsSearch.html",
+        "bytes": 550,
+        "sha256": "ced07f0b9d8815cf814bab93cadd79d8a557a6c6c3e9f12a0283213eea9a8814"
+      },
+      {
+        "path": "app/components/replayTV/replayTV.html",
+        "bytes": 8313,
+        "sha256": "3eba8698ab3845dd8dd06d78ca65bae3a83749ea672def2c32473951caabbed6"
+      },
+      {
+        "path": "app/components/search/search.html",
+        "bytes": 6848,
+        "sha256": "f5ba3254228fd37044aa5576f87f7f4a836efd797fe0587a8dd7a7c27ac2b079"
+      },
+      {
+        "path": "app/components/search/searchKeyboard.html",
+        "bytes": 12827,
+        "sha256": "bf85a8b606e8f0b5f8c0dcc6e43d6637a61a028343504865d301a97bbffc2824"
+      },
+      {
+        "path": "app/components/selectedItem/selectedItem.html",
+        "bytes": 2228,
+        "sha256": "2f0262f541cc560d879c8079c56d9214f0b493b1f74f31374e433815585486c8"
+      },
+      {
+        "path": "app/components/selectedItem/selectedItemSmall.html",
+        "bytes": 1687,
+        "sha256": "7f6200e50430b1fd1cf2648f10b7d3b3908bde23e6a4ef91e4da44416746468f"
+      },
+      {
+        "path": "app/components/settings/audio/settingsAudio.html",
+        "bytes": 1590,
+        "sha256": "3ecb8da9646d58915aae294494c23cd252a61dae0359a84428f238c4d551abe4"
+      },
+      {
+        "path": "app/components/settings/editInformationSettings/editInformationSettings.html",
+        "bytes": 2350,
+        "sha256": "d139e9d0fb777fc0f066d32b512fbbadd944f3311a3e148e1a6234ce5dd6fae4"
+      },
+      {
+        "path": "app/components/settings/editMarketingSettings/editMarketingSettings.html",
+        "bytes": 2303,
+        "sha256": "47884941d335832a0dabd77283789878cb881adfe3217b34aaf9eeccc017e944"
+      },
+      {
+        "path": "app/components/settings/editPrivacySettings/editPrivacySettings.html",
+        "bytes": 4026,
+        "sha256": "35f22ab9fcebc22de548a87e32c24b1ae630e63b284b2093a5b57ea9610f7a37"
+      },
+      {
+        "path": "app/components/settings/help/settingsHelp.html",
+        "bytes": 3060,
+        "sha256": "68738540fd090d00fbe82258105ef20766d608c6f67b08bbfd062678638e1f76"
+      },
+      {
+        "path": "app/components/settings/language/settingsLanguage.html",
+        "bytes": 4490,
+        "sha256": "c4ed774f65e8bbc451aba119549347b790cefc2f0a0f2035342b8bdfb34ac8ff"
+      },
+      {
+        "path": "app/components/settings/myTvSettings/pinProtection/pinProtection.html",
+        "bytes": 1351,
+        "sha256": "07d579a605a775eaf756969773bf1860be2656c8c80b3a32898f0c4dee0904fb"
+      },
+      {
+        "path": "app/components/settings/myTvSettings/settingsMyTv.html",
+        "bytes": 439,
+        "sha256": "fe8ce1d5a662ffcce974a29e6c966b76e372fb7c03cc3a5642116c1a9ae54b4f"
+      },
+      {
+        "path": "app/components/settings/privacyNoticeQr/privacyNoticeQr.html",
+        "bytes": 806,
+        "sha256": "69c854a330ea41057300956824a57f77992110156a8e08d75291273633e47b2b"
+      },
+      {
+        "path": "app/components/settings/privacySettings/privacySettings.html",
+        "bytes": 512,
+        "sha256": "8bbd87527929ebc4f98f39763b1cf404526909c31f69c0a22e61b374b551bab9"
+      },
+      {
+        "path": "app/components/settings/settings.html",
+        "bytes": 1076,
+        "sha256": "9a8ee52959737e02a5c9642cdc6dce178bac58f89bf3074da45614e5153480f4"
+      },
+      {
+        "path": "app/components/settings/system/settingsSystem.html",
+        "bytes": 1410,
+        "sha256": "b2b343997f0b044c17d105d3c658f62adba162e001de22ff3d5b15e3b4d6506b"
+      },
+      {
+        "path": "app/components/settings/terms/settingsTerms.html",
+        "bytes": 362,
+        "sha256": "2b1f77c817190d9fe768b9fadb2b6188730765934f96574475060d6a37d1e38c"
+      },
+      {
+        "path": "app/components/sidebar/sidebar.html",
+        "bytes": 6030,
+        "sha256": "5f393500633b145587fbce9162600d7cca186fcf33371794f03bbca6bb29d038"
+      },
+      {
+        "path": "app/components/splashScreen/splashScreen.html",
+        "bytes": 327,
+        "sha256": "f70d3cb75ba255ac1826dff8e112ff32a5c3d0c571615e5829ecfb705ee78488"
+      },
+      {
+        "path": "app/components/templates/back.html",
+        "bytes": 366,
+        "sha256": "3b179946977ad41b7ac44ef87aa4a90304579cee6a1820d5eca34107c86e4a85"
+      },
+      {
+        "path": "app/components/templates/profileback.html",
+        "bytes": 570,
+        "sha256": "f37a1a44682158f330a732462b764033cab241c0895a42aba9f0fd3709df3fa8"
+      },
+      {
+        "path": "app/components/templates/progressbar.html",
+        "bytes": 238,
+        "sha256": "d5e812b20bd64d7ed5cf58d0b376acc70ca716d29eea19d805ff630e7caab3ee"
+      },
+      {
+        "path": "app/components/templates/progressbarLarge.html",
+        "bytes": 247,
+        "sha256": "0ea8806aa38455d4674a74e8e6bcec9414d681ecf51e0306e80021f5566e35da"
+      },
+      {
+        "path": "app/components/templates/styleB.html",
+        "bytes": 3091,
+        "sha256": "5c92a3b012b73bb646db1e25bc1194d4d18c3d2cd5c3384902ef02c0259b0a6a"
+      },
+      {
+        "path": "app/components/templates/styleC.html",
+        "bytes": 3554,
+        "sha256": "70a75a14e47dc77c34c4762d7a183e0a471b8b380ba82a37286ba5635cf4f2d7"
+      },
+      {
+        "path": "app/components/templates/styleE.html",
+        "bytes": 2538,
+        "sha256": "4c6899597572fa0cd6295c7d8d159f496d3271df394a2e4b7e2d31b4089e7092"
+      },
+      {
+        "path": "app/components/templates/styleF.html",
+        "bytes": 2844,
+        "sha256": "ab681a6048ee7b500b96b0638c5db172c7f11b29ccd4e106736cabee8430e30e"
+      },
+      {
+        "path": "app/components/templates/styleG.html",
+        "bytes": 4038,
+        "sha256": "4c1c0bff924d4162b80652f5b972c2c6b40efb99366038ac441826be8ff4958d"
+      },
+      {
+        "path": "app/components/templates/styleH.html",
+        "bytes": 2844,
+        "sha256": "ab681a6048ee7b500b96b0638c5db172c7f11b29ccd4e106736cabee8430e30e"
+      },
+      {
+        "path": "app/components/templates/styleR1.html",
+        "bytes": 2111,
+        "sha256": "851677f28493ad952669845c691b9e0fe32a8a067bf0c4a3a77ba46981509dbe"
+      },
+      {
+        "path": "app/components/templates/styleR2.html",
+        "bytes": 3277,
+        "sha256": "1621d200e8c58f8e6b368fdf429d805ba5c0530328e3b7bd80c53bc5eab38340"
+      },
+      {
+        "path": "app/components/templates/tags.html",
+        "bytes": 30,
+        "sha256": "295f18aeaae0da1769d0883f846d5d40e906ca06c8ca051d5ff81c58cbe29563"
+      },
+      {
+        "path": "app/components/tvGuide/tvGuide.html",
+        "bytes": 7169,
+        "sha256": "fb8f8f605fbed87fcaaf23fca9d9a6d121f244a0d4c502ce1e5951e51bc39c8e"
+      },
+      {
+        "path": "app/components/tvGuide/tvGuidePlayer/tvGuidePlayer.html",
+        "bytes": 6907,
+        "sha256": "3f31cbb74abd09a033f593f0f5df94e7addfecc9ad4c9aaff3315398da92e7e0"
+      },
+      {
+        "path": "app/js/angular.all.min.js",
+        "bytes": 33138,
+        "sha256": "32415905a7c8fe35bef76b6c6f620d8171680310d0ada786b4984f7dd2872ec2"
+      },
+      {
+        "path": "app/js/components.all.min.js",
+        "bytes": 350524,
+        "sha256": "268b5a7244315f82ec66d608328beb3f16d6d23aa84eb97e515a314913733a7a"
+      },
+      {
+        "path": "app/js/layers.all.min.js",
+        "bytes": 172728,
+        "sha256": "69da83f393057620648e47f11d3e09ba357cd5365e91b22bf240c23233f8ae66"
+      },
+      {
+        "path": "app/js/libraries.all.min.js",
+        "bytes": 901637,
+        "sha256": "4fca43e967ad5ae323be2e29c868d74696ab59c20afac073cc425f39f89f91ed"
+      },
+      {
+        "path": "app/js/services.all.min.js",
+        "bytes": 160938,
+        "sha256": "be9d7ffafcf3bb2613c351fdc6b94c9442b4e3b807e6743e7106432c8ffc034d"
+      },
+      {
+        "path": "appinfo.json",
+        "bytes": 604,
+        "sha256": "c2baa556e6d9e430389d8a2d73b4916e663719ef1ef85acc0fbd1412430bf367"
+      },
+      {
+        "path": "assets/css/animate/animate.css",
+        "bytes": 25427,
+        "sha256": "cb09ab0572c6a6549a782e2843218c00285cb737ae50fe29a5061ca96aff0234"
+      },
+      {
+        "path": "assets/css/bootstrap/bootstrap.min.css",
+        "bytes": 140427,
+        "sha256": "1212f28ff9fe4b7829e31633b30c67bbb1209ecd1a7bb915f96b6e0eedaf02a4"
+      },
+      {
+        "path": "assets/css/caph/caph.min.css",
+        "bytes": 7362,
+        "sha256": "0dacab17dd0f82e62fa08d91436793a6700b8ea78cbe243eb5638ce32d4e8a42"
+      },
+      {
+        "path": "assets/css/colors.css",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "assets/css/fontAwesome/fontawesome-all.min.css",
+        "bytes": 75437,
+        "sha256": "a855dbc13e22e8f945f0bc001cf0c6422e8f59bdaeb920e8697df2b79b39b47c"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons.svg",
+        "bytes": 123502,
+        "sha256": "198751ebc0202f37818253419c17f06ab98ef770a729923ab50cbb18dbd24fa8"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons.ttf",
+        "bytes": 33240,
+        "sha256": "84c353a01167f12297377389f37c515675b57369ad32df65b81b8a8eac05a36d"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons.woff",
+        "bytes": 33316,
+        "sha256": "313b4b9a226492eb2520421c256e9a3bde75db974ba28f3e1f059de1fd83aaa3"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons2.svg",
+        "bytes": 1994,
+        "sha256": "ffbc90623784798796e1b89e41509ac20d5944d99d1d4484d237d3aaa831d28f"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons2.ttf",
+        "bytes": 1440,
+        "sha256": "ced1bec9eb05d237a0756b642383e0d959c8757d375950593f88559ca2f4968b"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons2.woff",
+        "bytes": 1516,
+        "sha256": "94c9c6df148a2b6b3ebb21e7d1f675ffdf4c3b6776053032eb62775b939dd294"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons3.svg",
+        "bytes": 5753,
+        "sha256": "c4affe4d6b47e3be5ec37dd4670beffbf0df1194d33e2d9f2e485ad1dd10ba80"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons3.ttf",
+        "bytes": 2564,
+        "sha256": "f65ad9487c49829db10654a74cca1cc5346e18f9fcba09768347e9780d61108c"
+      },
+      {
+        "path": "assets/css/icons/fonts/icons3.woff",
+        "bytes": 2640,
+        "sha256": "5723ca20a5eff4079439298a25894b426413b241205c683dac00f08c25dfe1cb"
+      },
+      {
+        "path": "assets/css/icons/style.css",
+        "bytes": 10884,
+        "sha256": "50eaa3d0a4b5dff817e9d878855ec6fab154e1ef406b08281343d296a4f6494f"
+      },
+      {
+        "path": "assets/css/main.css",
+        "bytes": 104026,
+        "sha256": "adae03ca394aac013e0e65821f201fe50a81a08c173698c86093d9fdcff8e493"
+      },
+      {
+        "path": "assets/css/ngDialog/ngDialog-theme-default.min.css",
+        "bytes": 3511,
+        "sha256": "ba8c10384bc19fd6f07bbb2228dc1cfb4a8de7cd3a0d96b34e55fc98ddd6a7bd"
+      },
+      {
+        "path": "assets/css/ngDialog/ngDialog.min.css",
+        "bytes": 1477,
+        "sha256": "141ba3c129f647cc1b01aec668c3c31edd57ed50055b120bf816dd6722c45d33"
+      },
+      {
+        "path": "assets/css/webfonts/fa-brands-400.svg",
+        "bytes": 698042,
+        "sha256": "c15e015b7751725f243d5d26283b08f299e3722074ed6aceea4813a6c4f8584c"
+      },
+      {
+        "path": "assets/css/webfonts/fa-brands-400.ttf",
+        "bytes": 129612,
+        "sha256": "70726f98e0d98f543d5fde05a3a74bb131c5c67f5fbffcf4d41b7f68bca2b56b"
+      },
+      {
+        "path": "assets/css/webfonts/fa-brands-400.woff",
+        "bytes": 87688,
+        "sha256": "17ce8b9d612897d1fefd5cd2096dbd83b82d05dd5d1f60421aca15c4ce2445ac"
+      },
+      {
+        "path": "assets/css/webfonts/fa-brands-400.woff2",
+        "bytes": 74768,
+        "sha256": "dc64d7192f84497cacad5c10aef682562c24aa6124270f85fe247e223607f3ed"
+      },
+      {
+        "path": "assets/css/webfonts/fa-regular-400.svg",
+        "bytes": 145254,
+        "sha256": "30a05c84a5f090295d368f2f169de73a00265d3c5a0d8a12f92a780efcd928a1"
+      },
+      {
+        "path": "assets/css/webfonts/fa-regular-400.ttf",
+        "bytes": 34092,
+        "sha256": "112491dccca97bf50ec7adff8d430dcba6d0b71e0a0b20386f814f3bf5bb94b5"
+      },
+      {
+        "path": "assets/css/webfonts/fa-regular-400.woff",
+        "bytes": 16804,
+        "sha256": "2835b63ffc892d01aac2cc346969b501c845d9184f738589779ec176937e1f33"
+      },
+      {
+        "path": "assets/css/webfonts/fa-regular-400.woff2",
+        "bytes": 13552,
+        "sha256": "ccf4db1eeb68c96e05e74f8ebfa75cc60c3a0fed862dae6b0ad85d4e1b5b4e4f"
+      },
+      {
+        "path": "assets/css/webfonts/fa-solid-900.svg",
+        "bytes": 821453,
+        "sha256": "65145a2209f67794965440444c7bdc2a6afc88d4a77a860390b15fd44c54f9fc"
+      },
+      {
+        "path": "assets/css/webfonts/fa-solid-900.ttf",
+        "bytes": 186444,
+        "sha256": "7a58f741ff539af94798ff561c918e5841d7e6164e90cbe57befdec4a16f6a4e"
+      },
+      {
+        "path": "assets/css/webfonts/fa-solid-900.woff",
+        "bytes": 96256,
+        "sha256": "20464aebbff54cc17776497ce4112c3374a54b38f7ba5f58eec12174149d6742"
+      },
+      {
+        "path": "assets/css/webfonts/fa-solid-900.woff2",
+        "bytes": 74256,
+        "sha256": "f18c486a80175cf02fee0e05c2b4acd86c04cdbaecec61c1ef91f920509b5efe"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-Bold.otf",
+        "bytes": 134008,
+        "sha256": "1ca271a80933e74ec24d204e89779f18058ecd134c6fb8cce36dfe9e8e5a46b2"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-BoldItalic.otf",
+        "bytes": 134684,
+        "sha256": "f85dad4b07a1d4480cce1a1f2a9fd09c1281819f693dcc114fcf13cefdcbf4c7"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-ExtraBold.otf",
+        "bytes": 133672,
+        "sha256": "ef6da4900dacb0b9f87474d15882677beeb4f5ca6206a5c7f7656e1aaaeab387"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-ExtraBoldItalic.otf",
+        "bytes": 134368,
+        "sha256": "6473bcfa6972dcf763b8ad8f7a5e3fa873ae28482da417538cfbcfc685cb7e31"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-Medium.otf",
+        "bytes": 132560,
+        "sha256": "1012a48ff604199d9f6c47f952aec88d273cd3f3cecd1c33c65cbce417b0b501"
+      },
+      {
+        "path": "assets/fonts/TeleNeo-MediumItalic.otf",
+        "bytes": 133184,
+        "sha256": "d5afa3dd2031d8060b0f8a46941de86c6d356e70e7193d7dff476d2ebdc6a24e"
+      },
+      {
+        "path": "assets/html/dataPrivacyNoticeHeader.html",
+        "bytes": 3532,
+        "sha256": "ccb3a39d3e262960f742268007b6bc895979ba2f8b190a2dd9ee7f0821a4c5cf"
+      },
+      {
+        "path": "assets/html/trackersEL.html",
+        "bytes": 3661,
+        "sha256": "878d7c0cb2791266810d6e9d51ee9655de786d45f81a2c7f224b490ddef674fd"
+      },
+      {
+        "path": "assets/html/trackersEN.html",
+        "bytes": 2216,
+        "sha256": "143d4ae492e9e30b9fd6ad88b6594557dd9d800ab372b1a9f1d655a4e7646b5d"
+      },
+      {
+        "path": "assets/images/backgrounds/blue_bg.png",
+        "bytes": 68531,
+        "sha256": "44d7588950b4c4f17fc6fd6ce48b3111b6f150d2961bbc3f03665d63c227a66f"
+      },
+      {
+        "path": "assets/images/backgrounds/green_bg.png",
+        "bytes": 52667,
+        "sha256": "e8f2725db746d166097943f22d5ee51058acaa261c4b43cd2d917b864acc9eae"
+      },
+      {
+        "path": "assets/images/backgrounds/green_blue_bg.png",
+        "bytes": 69528,
+        "sha256": "1b5a8d5a3752c3af0553f11899b4eee59f429115c84452812741f7e26f39e3af"
+      },
+      {
+        "path": "assets/images/backgrounds/purple_bg.png",
+        "bytes": 68776,
+        "sha256": "f9994b9185f26f614ae830b61737d8aacd327551f41ea01f5b6ca3798cbec3e2"
+      },
+      {
+        "path": "assets/images/backgrounds/recs_off.jpg",
+        "bytes": 571095,
+        "sha256": "96ce1644c9792e874f1e3cd4fe72d951c04bbe3cfa4d53fcf1701daf58e49a70"
+      },
+      {
+        "path": "assets/images/backgrounds/recs_on.jpg",
+        "bytes": 780187,
+        "sha256": "d1902576e444838e2fb2b206a7bf1aa51750c3c8ade98e7d49cea1a1522543ba"
+      },
+      {
+        "path": "assets/images/backgrounds/welcomeScreenClean.png",
+        "bytes": 1677159,
+        "sha256": "0d8657b573a6929e34f80da85c344513c2ffa3b3a38292a0188768a3ede2cac6"
+      },
+      {
+        "path": "assets/images/bell-large.png",
+        "bytes": 4525,
+        "sha256": "2d1850fe2de83bf4ac0c0170fbc21048f7b4cc5d4a7ec07d97d2d02d90c73511"
+      },
+      {
+        "path": "assets/images/bell.png",
+        "bytes": 677,
+        "sha256": "b66803109d7b9b15f72a9351cc5aa27eb30f6e77a94a5c076e78e7036ab62824"
+      },
+      {
+        "path": "assets/images/cast-role-icons/Actor.png",
+        "bytes": 6233,
+        "sha256": "19bff5bc1a94a975550430164e753a741838b3e7a1604da8b7027bce7a530386"
+      },
+      {
+        "path": "assets/images/cast-role-icons/Director.png",
+        "bytes": 6380,
+        "sha256": "5b1e3ea03736b90aa4910f3aae89f73223aa062d563e2a8913551f163732d1b2"
+      },
+      {
+        "path": "assets/images/cast-role-icons/Music.png",
+        "bytes": 6348,
+        "sha256": "b91b6be4cc345c6ff8f8398c4db0f7808612ec9b33e41ece36ee2f5651faa369"
+      },
+      {
+        "path": "assets/images/cast-role-icons/Screenwriter.png",
+        "bytes": 4396,
+        "sha256": "85e5a1eaa85ad7ae97e96ff11a00a709873039f61c7eb5fba6bc29a29326f625"
+      },
+      {
+        "path": "assets/images/cast-role-icons/Voice.png",
+        "bytes": 6233,
+        "sha256": "19bff5bc1a94a975550430164e753a741838b3e7a1604da8b7027bce7a530386"
+      },
+      {
+        "path": "assets/images/delete.png",
+        "bytes": 605,
+        "sha256": "429ab8b706cbd948d15bb3a3e265727ee4f7e9598480017e9c9b7b7f51ce7054"
+      },
+      {
+        "path": "assets/images/details-icons/4K.png",
+        "bytes": 1236,
+        "sha256": "d400389a15d815dc8003c9dcd6a1454c164d5a22a8c9932c6e5ee9cbbe654666"
+      },
+      {
+        "path": "assets/images/details-icons/DD.png",
+        "bytes": 689,
+        "sha256": "81b1bf7df0eabaa71ee63321f03c21ddad21fce08ae470dff9c30c88a35c7c82"
+      },
+      {
+        "path": "assets/images/details-icons/HD.png",
+        "bytes": 859,
+        "sha256": "39554c15ed7068e97d7d0757c4d9377ef84b6b92f1b67ff8759a918597db6a8a"
+      },
+      {
+        "path": "assets/images/details-icons/captions.png",
+        "bytes": 3154,
+        "sha256": "0c55b411e353d990e7058a79b621d130ddfcf4e53f630bd9a9c6d4d421618de9"
+      },
+      {
+        "path": "assets/images/details-icons/kids.png",
+        "bytes": 34319,
+        "sha256": "cf1b0fa93e904e8a62cffc4a573a795f7c6477e447100caae7d7a884b3bef7d1"
+      },
+      {
+        "path": "assets/images/details-icons/oscars.png",
+        "bytes": 550,
+        "sha256": "dd0ba9081fa84849ff116d06bb88927b0d911b2f448096772dd2f347944823dd"
+      },
+      {
+        "path": "assets/images/f-numbers/0.png",
+        "bytes": 18468,
+        "sha256": "b7cdef2c28bec8598db2fea31e444b0bbccaf541d6ac11697979137bca1f46b1"
+      },
+      {
+        "path": "assets/images/f-numbers/1.png",
+        "bytes": 23055,
+        "sha256": "06aa4cad58b79dfb933dfc4b3cbfbe8951042fa1bfcdd21e83df4ed443d464bb"
+      },
+      {
+        "path": "assets/images/f-numbers/10.png",
+        "bytes": 32295,
+        "sha256": "f37abdafd65d22dd2b627b4f7627f3ba3d199af72a302bdc5c24c794cc7e4708"
+      },
+      {
+        "path": "assets/images/f-numbers/11.png",
+        "bytes": 36914,
+        "sha256": "b4ccbeb4ad7a50bd7e560e2325e3b76dcca42e8104de797adc50c6e4769bf39d"
+      },
+      {
+        "path": "assets/images/f-numbers/12.png",
+        "bytes": 38936,
+        "sha256": "28092942e5350e74964b365d372a01e104035ad1827a1647f42e6ada9d941560"
+      },
+      {
+        "path": "assets/images/f-numbers/13.png",
+        "bytes": 37084,
+        "sha256": "16941c14bc3174cc71a73e2c35892cc38ca54a517135984975782d1cde26a78b"
+      },
+      {
+        "path": "assets/images/f-numbers/14.png",
+        "bytes": 35938,
+        "sha256": "01336300527bad4b9a5c086b55ca04c8bc326b2b18d5125387ff18574c3286e4"
+      },
+      {
+        "path": "assets/images/f-numbers/15.png",
+        "bytes": 39472,
+        "sha256": "f7939eb483d9c734bdee33e4ca0b79c21a21a8c5f52c8694fdac3dae894ba68d"
+      },
+      {
+        "path": "assets/images/f-numbers/16.png",
+        "bytes": 33664,
+        "sha256": "cffa36ca93f012e89127c32f069991dc3b0f1827c64a964ee872fc9ce4f50bdb"
+      },
+      {
+        "path": "assets/images/f-numbers/17.png",
+        "bytes": 39110,
+        "sha256": "7d2f6af72584a032279b141c7e7c443111673218903ffd3b113c624813f2eda8"
+      },
+      {
+        "path": "assets/images/f-numbers/18.png",
+        "bytes": 37298,
+        "sha256": "c48365b48f88a03c7dbfe9072d3bb832830f9551455c3c3be73c294f263e9e73"
+      },
+      {
+        "path": "assets/images/f-numbers/19.png",
+        "bytes": 42029,
+        "sha256": "5287d304cba532f299da6f1c869d6d4bad112943dab902edcbc636f9769a2e55"
+      },
+      {
+        "path": "assets/images/f-numbers/2.png",
+        "bytes": 23634,
+        "sha256": "58fe130a06d09a740a9efe824312d6aacb28d82ed3b5308da43f2f733639d228"
+      },
+      {
+        "path": "assets/images/f-numbers/3.png",
+        "bytes": 21428,
+        "sha256": "2c8a7afe562b30e924addedca2af69c2d0559f77ec140295effda4f9f9284f85"
+      },
+      {
+        "path": "assets/images/f-numbers/4.png",
+        "bytes": 22753,
+        "sha256": "5d0c072014ffd6c7f8f162dd764ca2fca6d752453f086dcc4ed8df488ce51aa7"
+      },
+      {
+        "path": "assets/images/f-numbers/5.png",
+        "bytes": 23275,
+        "sha256": "05f543bd97604bce3a6f7a09459222935ae45b07a7feb4cbf82c574453a7a284"
+      },
+      {
+        "path": "assets/images/f-numbers/6.png",
+        "bytes": 20151,
+        "sha256": "f0d776e98361fb09df556c9947fa3a69a2e73c159a5533b5ec780d4517b9ffee"
+      },
+      {
+        "path": "assets/images/f-numbers/7.png",
+        "bytes": 26235,
+        "sha256": "f227a6608bf8d9fe5fec58a9f0912fc248b980f4ca87e7b25d561bb1a54cc5b8"
+      },
+      {
+        "path": "assets/images/f-numbers/8.png",
+        "bytes": 23449,
+        "sha256": "c1f892aa34c5ba9c1e463a4e6b58af5fa2cdb400ac78bef548174491670b55b0"
+      },
+      {
+        "path": "assets/images/f-numbers/9.png",
+        "bytes": 38604,
+        "sha256": "6402f12ea6b34b1176a46255844bfbcf0818e8328e4840001771fc3103c66e0a"
+      },
+      {
+        "path": "assets/images/gradients/carousel-bg.png",
+        "bytes": 129534,
+        "sha256": "5a3a1af9792dfc6649b1d00fbc16e45ca95d777c77cce0ad6a05ba5d671060f2"
+      },
+      {
+        "path": "assets/images/gradients/full-poster-shadow.png",
+        "bytes": 17553,
+        "sha256": "17219a05d4a9fb8c6c6b2569e5d34ef22c4a99f6e1f3b9aa0e0acbe7abb21f7e"
+      },
+      {
+        "path": "assets/images/gradients/gradient_free_run.png",
+        "bytes": 68817,
+        "sha256": "83fcd0a80952095babbe28c0072ca8b256e279188f0e03d81a63358d08d6dc33"
+      },
+      {
+        "path": "assets/images/gradients/gradient_promotion.png",
+        "bytes": 76826,
+        "sha256": "5169512e1b3e13caf65f0a553188eb68b041457910298b7da825824012de83a0"
+      },
+      {
+        "path": "assets/images/gradients/gradient_promotion_kid.png",
+        "bytes": 80541,
+        "sha256": "6c931ebe6b7908cba9949b11d7d32c216107999a66ba053508765fcedb527eec"
+      },
+      {
+        "path": "assets/images/gradients/gradient_selected_item.png",
+        "bytes": 52026,
+        "sha256": "464847156b184cec6e482ef9fe5333c48e026d0dee6510f8f94ac895fa7f6ae5"
+      },
+      {
+        "path": "assets/images/gradients/gradient_selected_item_kid.png",
+        "bytes": 44985,
+        "sha256": "ff665f34705d912fd81a2f7ad0eee6a223180c282d45870d05143632a8184c2e"
+      },
+      {
+        "path": "assets/images/gradients/gradient_selected_item_kid_long.png",
+        "bytes": 59555,
+        "sha256": "39d64dd7ab9f284f7ccea22f673e8b6cb735163463b9c215f6563a6928db9c99"
+      },
+      {
+        "path": "assets/images/gradients/gradient_selected_item_long.png",
+        "bytes": 53627,
+        "sha256": "4821bd4b87fff7e368dcb9d3bd1a9f9f334506a1fb13a0ec744cbb9c5fd607f3"
+      },
+      {
+        "path": "assets/images/gradients/gradient_sidebarOverlay.png",
+        "bytes": 12987,
+        "sha256": "316b0843675f16e011113ec88cf1120d7c4ac2f90cd655a52b0b6ff96c162a11"
+      },
+      {
+        "path": "assets/images/gradients/gradient_sidebarOverlay_kid.png",
+        "bytes": 997696,
+        "sha256": "19524537ff2b8200121e62ec024f9e7f4277109bb3bf5e8f4b05e4134b7300b1"
+      },
+      {
+        "path": "assets/images/gradients/gradient_vod.png",
+        "bytes": 76465,
+        "sha256": "4696debce5847b99b713fde6954f199249072df7ed25711d941f4c972efa0ee5"
+      },
+      {
+        "path": "assets/images/gradients/gradient_vod_kid.png",
+        "bytes": 68902,
+        "sha256": "bf095e646647051be915b01d713c7caf7054dfb421fc39171ced8ca28fae62bd"
+      },
+      {
+        "path": "assets/images/gradients/oscars-bg.png",
+        "bytes": 40068,
+        "sha256": "70fc9e2ab9d3d7e15dddd03d23629da08afa0e7b2d55dba578e89784389103e4"
+      },
+      {
+        "path": "assets/images/gradients/poster_shadow.png",
+        "bytes": 198772,
+        "sha256": "3d1df942a70971380706919ebc231e9e131673e2cc0624e4501a645f286c58fa"
+      },
+      {
+        "path": "assets/images/heart.png",
+        "bytes": 38167,
+        "sha256": "98fcfc9bcccf0c481387e68d45711cbfe94c14bdb288b6c522b3aaa6ae20b100"
+      },
+      {
+        "path": "assets/images/home.png",
+        "bytes": 27840,
+        "sha256": "16d231811f44f2b830682d3aa1dec0233be1550a3a92025978ff46038cd613fb"
+      },
+      {
+        "path": "assets/images/magentatv_logo.png",
+        "bytes": 9600,
+        "sha256": "36c79cc788909f6586b15c656283eeac606d82629a14134765102c141b370483"
+      },
+      {
+        "path": "assets/images/placeholders/list_placeholder.png",
+        "bytes": 2465,
+        "sha256": "d9d3ee02932aa9775ab313e8f089ad2a9d88dd5560a53dec87f2226fcd33da27"
+      },
+      {
+        "path": "assets/images/placeholders/list_placeholder_blue.png",
+        "bytes": 1159,
+        "sha256": "6d5a623af44d5958a1761474b9b093138f35bc846e3bd040bc318f4dca4f4d2a"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_a.png",
+        "bytes": 16299,
+        "sha256": "28747c208363c348b3da75cb3f56e8f4ee216252716017ba717a6b065e3b17d0"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_a_old.png",
+        "bytes": 11118,
+        "sha256": "baeac73ce4935531f09d8b8d0fb8d99c242d9c31f03105a9e701bd81d5afe3c1"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_c.png",
+        "bytes": 6897,
+        "sha256": "ca9e8791669412d17f26d422badfa1df9adaacced565dd1363cab77137565331"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_cast.png",
+        "bytes": 16299,
+        "sha256": "28747c208363c348b3da75cb3f56e8f4ee216252716017ba717a6b065e3b17d0"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_cast_big.png",
+        "bytes": 37972,
+        "sha256": "8da577e58535a18d69401d5e8f735606f857d1b8ad0e18ee09b264f8c46b0336"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_h.png",
+        "bytes": 54558,
+        "sha256": "4d162c6cd6f93b5ae11ebf4cb2a6b5d0f37be79180b42f350ebd15afd1b02829"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_h_list.png",
+        "bytes": 54558,
+        "sha256": "4d162c6cd6f93b5ae11ebf4cb2a6b5d0f37be79180b42f350ebd15afd1b02829"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_tv.png",
+        "bytes": 12938,
+        "sha256": "93d64185e1073e37375b81afd783b9359d964423776f1ed0f76fdde08cb9a658"
+      },
+      {
+        "path": "assets/images/placeholders/placeholder_v.png",
+        "bytes": 18116,
+        "sha256": "f88a6888bfef59e4a3a90bb035d49304816299c7baa10a381182c24366f55082"
+      },
+      {
+        "path": "assets/images/placeholders/semi-transparent-placeholder.png",
+        "bytes": 94299,
+        "sha256": "339b91426f1eeb5d3fe72473e17c5575a2be0b5340f4f476d4b8d669c63ea90b"
+      },
+      {
+        "path": "assets/images/rating/avatar-g.png",
+        "bytes": 20933,
+        "sha256": "b57292f1174a1d05d6b9231a37a3a0cd060ef247f91187b5f9f4ecd705d6cded"
+      },
+      {
+        "path": "assets/images/rating/avatar-nc-17.png",
+        "bytes": 24009,
+        "sha256": "b5198a07be83ccf80b47d9068d11cf648e3df2f0eac359e7da7b141851662a80"
+      },
+      {
+        "path": "assets/images/rating/avatar-pg-13.png",
+        "bytes": 22478,
+        "sha256": "31795505528ffd94617b278bfe876d86ac68c1658d34a51190e8349d46718c79"
+      },
+      {
+        "path": "assets/images/rating/avatar-pg.png",
+        "bytes": 21793,
+        "sha256": "1620c581334712b09c9f54706667db116775e28d9294b1c32c598657215373ac"
+      },
+      {
+        "path": "assets/images/rating/avatar-r.png",
+        "bytes": 24142,
+        "sha256": "877e275ab60a9ad23340c65c699187cc1eb97fc68889fcfec06e86010fbab607"
+      },
+      {
+        "path": "assets/images/rating/g.png",
+        "bytes": 2641,
+        "sha256": "c1d0f5febcf94a2610926156def42df563c1c2e2f1b0a2d6fd6a3bc9a312f906"
+      },
+      {
+        "path": "assets/images/rating/nc-17.png",
+        "bytes": 2801,
+        "sha256": "390f6ae6629e0ccf206618a2085fdf039a88c9a14b88388a348fb6ced0ba845e"
+      },
+      {
+        "path": "assets/images/rating/pg-13.png",
+        "bytes": 2672,
+        "sha256": "52f26abc5a352a8a1517793b5ce5578fbafc83cd4890bc602e520dace5381bb8"
+      },
+      {
+        "path": "assets/images/rating/pg.png",
+        "bytes": 2621,
+        "sha256": "146ba0e6ab4fde212142834a30a9b4f315dadcb1504f9ddd33dd55f4a3b8375e"
+      },
+      {
+        "path": "assets/images/rating/r.png",
+        "bytes": 2774,
+        "sha256": "99ece6046a989fcbb69779180b643aa286a5e3478b84b8553fde558cc706105f"
+      },
+      {
+        "path": "assets/images/sports_statistics.png",
+        "bytes": 1733,
+        "sha256": "d0213cca96519e4cc190972403749c8fe06160da891936808d409aea01e16999"
+      },
+      {
+        "path": "assets/images/warning.png",
+        "bytes": 3192,
+        "sha256": "a1e2a6301a74b93383a9fc21b4692f007d0e5421fc4888a7d60ddb4fd40aefb2"
+      },
+      {
+        "path": "assets/images/welcome-screen/cosmotetv_qr.png",
+        "bytes": 11362,
+        "sha256": "838ea893edaae92b4ef96e5feb7de46c6b142b7a1afd1eabb1293692a1aa0577"
+      },
+      {
+        "path": "assets/images/welcome-screen/satelite_qr.png",
+        "bytes": 11362,
+        "sha256": "838ea893edaae92b4ef96e5feb7de46c6b142b7a1afd1eabb1293692a1aa0577"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-background.png",
+        "bytes": 71138,
+        "sha256": "2848ec6304f2168e75d16ec9a3924fb38630e2e47008f5bc51fecc5bcf5eecca"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-gradient.png",
+        "bytes": 39680,
+        "sha256": "f8cb4eee469c49a8a5f2236f1adf8f48fff3bd625f698b5ffb84c5d910cc5a3e"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-screen-1.png",
+        "bytes": 2543276,
+        "sha256": "a83d34d47b25b1aa19cacf6b791d2ab113b937fde4561c7bebf792e9e9394978"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-screen-2-full.png",
+        "bytes": 489248,
+        "sha256": "af3280c7089cfda272224fbcd0d32c041cd43bd78cefae89cdf4b599de873dac"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-screen-3-full.png",
+        "bytes": 227112,
+        "sha256": "d2ea1e88533cc250d42945b8218f937c7a59f06f13432f7967d771b119f4591e"
+      },
+      {
+        "path": "assets/images/welcome-screen/welcome-screen-4-full.png",
+        "bytes": 502679,
+        "sha256": "691ee4906988f26163a4ac51a09f125b72e5e31b5736f21993d40d5d1904c8e7"
+      },
+      {
+        "path": "assets/libs/nagra/JswbwInterface.js",
+        "bytes": 6812,
+        "sha256": "542c250d32d963f7defcce791fae14a45f7ac1d9789f4557d8d578c1b678b4e2"
+      },
+      {
+        "path": "assets/libs/nagra/jswbw2.js",
+        "bytes": 139500,
+        "sha256": "11d152dac232321b833293afd26e37eeb5114f5578bf2bbdf19b6e60f2a176ba"
+      },
+      {
+        "path": "assets/libs/nagra/pullAdapter.js",
+        "bytes": 78625,
+        "sha256": "5332611023527b3ec1dd02e22cb5523d02de8f552c92c08e75f6f1a1b15eb39d"
+      },
+      {
+        "path": "assets/libs/shaka-v2.5.19/shaka-player.compiled.js",
+        "bytes": 325606,
+        "sha256": "da66a9aef6486df5c852f377db3746ce0528ff7c7cc497d2291b99849f5d8b74"
+      },
+      {
+        "path": "assets/libs/shaka-v4.3.4/shaka-player.compiled.js",
+        "bytes": 435421,
+        "sha256": "800f993d0b51b424b8747e6f9a48f8e31326d5635afa1853f67a43448eb51819"
+      },
+      {
+        "path": "assets/libs/youbora/sp.min.js",
+        "bytes": 156410,
+        "sha256": "070e78155a2a8aea164e06cf4ef50b7b75a7bb8f4fc7786d5d032f979f9367ce"
+      },
+      {
+        "path": "assets/libs/youbora/sp.min.new.js",
+        "bytes": 175793,
+        "sha256": "7178aeb1d44e2c6cafe581db6d3f5f4dc3583bef6db44f5d589503213bb7579e"
+      },
+      {
+        "path": "i18n/en.json",
+        "bytes": 103355,
+        "sha256": "1afca35212b4f1648a4a387ec6c80ead47fb9b62261796547f81b6a2abc02ae4"
+      },
+      {
+        "path": "i18n/gr.json",
+        "bytes": 153309,
+        "sha256": "df1147ae03bcd2192cb403e6253aace0d6e98eec3658d9ebb9b30e9c331eb2f2"
+      },
+      {
+        "path": "icon.png",
+        "bytes": 3232,
+        "sha256": "22f05f354f2b9234794dbdcc197914ac5a17af3ec3ffc8eab3a882140475f58c"
+      },
+      {
+        "path": "index.html",
+        "bytes": 2256,
+        "sha256": "0d9c3228570455176116e437bf28059e7abefe1536125f55dfa8db659dfaecb8"
+      },
+      {
+        "path": "largeIcon.png",
+        "bytes": 4926,
+        "sha256": "0ffff1fbcc50ed79b2bc8cfbc58d2ebb8fca08f4dc067233db7e83892272f839"
+      },
+      {
+        "path": "largeIconOld.png",
+        "bytes": 52515,
+        "sha256": "4440295aaa6c8895bb6374937a982a6ef75366cf2423f6cb4a09c0c3259c8829"
+      },
+      {
+        "path": "lib/webOS.bak.js",
+        "bytes": 11903,
+        "sha256": "2f36280df249b9fc56934add81c46e4bfee2bee249003fb79836f866035f9c11"
+      },
+      {
+        "path": "lib/webOS.js",
+        "bytes": 10338,
+        "sha256": "fe03a062b3bd23d4daa435c210f780cf0873aec98523acede65387cf434adf02"
+      },
+      {
+        "path": "oldIcon.png",
+        "bytes": 52515,
+        "sha256": "4440295aaa6c8895bb6374937a982a6ef75366cf2423f6cb4a09c0c3259c8829"
+      },
+      {
+        "path": "resources/el/appinfo.json",
+        "bytes": 21,
+        "sha256": "02581e77655cccaac3726d0f5dd8ed3cf8effa442874900b34b8272830365c18"
+      }
+    ],
+    "sourcePackage": {
+      "appId": "gr.cosmote.cosmotetv",
+      "version": "1.35.5",
+      "sha256": "c02855ffa63bbc19bee1e16b7425a98b0983b46cb9c891b7c5207bce780e3877",
+      "source": "LG Content Store; authorized own-TV package acquisition"
+    }
+  },
+  "config": {
+    "filename": "MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz",
+    "sha256": "785a189415b5dcf02eff8e6d5f7a91a0adea4ee1dc7dcaea96fec069eca6181f",
+    "bytes": 5812,
+    "unpackedBytes": 18713,
+    "files": [
+      {
+        "path": "source-software-profile-response.bin",
+        "bytes": 4093,
+        "sha256": "6c250ffd04d0ae172ab6b08767af9bf92505e1a7551982ce8ff67582a0dcdf15"
+      },
+      {
+        "path": "auth-discovery-response.bin",
+        "bytes": 1146,
+        "sha256": "9143c13086d3da00afd5ac2b5f6ba8cb4dd682bd940492b4d2dd0339e78546c9"
+      },
+      {
+        "path": "terminalParameters-response.bin",
+        "bytes": 13474,
+        "sha256": "e314955a4f4e5150f69aecadf9ec58c63f841c756b8705fbcb13e7eeae997284"
+      }
+    ],
+    "anonymous": true,
+    "source": "Exact anonymous public provider configuration responses; no account or cookie sent during acquisition"
+  },
+  "audit": {
+    "genericStaticFrontendOnly": true,
+    "userAuthorizedGenericAssetsBundle": true,
+    "accountDataIncluded": false,
+    "browserProfilesIncluded": false,
+    "cookiesOrTokensIncluded": false,
+    "tvProvisioningIncluded": false,
+    "cdmIncluded": false,
+    "personalDataObserved": false,
+    "vendorNoticesRetainedUnchanged": true,
+    "vendorAssetsRelicensed": false,
+    "originalPlainIdentical": 130,
+    "sourceNcgMembers": 125,
+    "runtimeIdentity": "Linux PC; independently generated software instance UUID"
+  }
+}

@@ -1,0 +1,119 @@
+#!/bin/sh
+set -eu
+umask 077
+case "$0" in */*) base=${0%/*} ;; *) base=. ;; esac
+APPDIR=$(CDPATH= cd -- "$base" && pwd)
+RUNTIME="$APPDIR/opt/electron/electron"
+APP="$APPDIR/opt/magentatv-tv"
+unset ELECTRON_RUN_AS_NODE ELECTRON_DISABLE_SANDBOX NODE_OPTIONS NODE_PATH LD_PRELOAD LD_LIBRARY_PATH
+unset MAGENTA_FRONTEND_DIR MAGENTA_CONFIG_DIR MAGENTA_ELECTRON_PATH MAGENTA_PROFILE_DIR MAGENTA_SMOKE_RUN
+
+for argument in "$@"; do
+    case "$argument" in --fullscreen|--check|--help) ;; *) printf '%s\n' 'MAGENTA_TV_ARGUMENT_INVALID' >&2; exit 64 ;; esac
+done
+
+if [ "${1:-}" = --help ]; then
+    printf '%s\n' 'MagentaTV for Linux preview' \
+      '  --fullscreen  Open in fullscreen (automatic in Steam Gaming Mode).' \
+      '  --check       Check public host resources headlessly; this is not a playback test.' \
+      'First-run playback-component setup may restart the application once.' \
+      'If FUSE is unavailable, run this AppImage with --appimage-extract-and-run.' \
+      'The Chromium sandbox remains enabled. Startup errors are stored privately in the XDG state directory.'
+    exit 0
+fi
+
+# This path starts the bundled runtime without Chromium, a display, a user
+# profile or network. The host checks only the packaged public resources.
+if [ "${1:-}" = --check ]; then
+    export ELECTRON_RUN_AS_NODE=1
+    exec "$RUNTIME" "$APP/src/main.cjs" --check
+fi
+
+case "${XDG_STATE_HOME:-}" in
+    /*) state_base=$XDG_STATE_HOME ;;
+    *) state_base=${HOME:?HOME is required}/.local/state ;;
+esac
+state="$state_base/magentatv-tv-linux"
+if [ -L "$state" ]; then
+    printf '%s\n' 'MAGENTA_TV_UNSAFE_STATE_DIRECTORY' >&2
+    exit 73
+fi
+mkdir -p -- "$state"
+chmod 700 -- "$state"
+log="$state/startup.log"
+if [ -L "$log" ]; then
+    printf '%s\n' 'MAGENTA_TV_UNSAFE_STARTUP_LOG' >&2
+    exit 73
+fi
+temporary=$(mktemp "$state/.startup-XXXXXXXX")
+chmod 600 -- "$temporary"
+mv -f -- "$temporary" "$log"
+fail() {
+    printf '%s\n' "$1" >> "$log"
+    printf '%s\n' "$1" >&2
+}
+if [ -n "${DISPLAY:-}" ]; then
+    backend=x11
+elif [ -n "${WAYLAND_DISPLAY:-}" ] && [ -n "${XDG_RUNTIME_DIR:-}" ]; then
+    backend=wayland
+else
+    fail 'MAGENTA_TV_NO_DISPLAY: Start from a graphical desktop or Steam Gaming Mode.'
+    exit 78
+fi
+
+# The bundled SUID helper is deliberately omitted: setuid cannot operate from
+# a normal AppImage mount. Prefer Chromium's namespace sandbox. A caller may
+# explicitly select an existing administrator-installed helper instead; this
+# never changes that helper or the host's sandbox policy.
+namespace_sandbox=1
+if [ -n "${CHROME_DEVEL_SANDBOX:-}" ]; then
+    case "$CHROME_DEVEL_SANDBOX" in /*) ;; *) fail 'MAGENTA_TV_SANDBOX_HELPER_INVALID'; exit 73 ;; esac
+    if [ -L "$CHROME_DEVEL_SANDBOX" ] || [ ! -f "$CHROME_DEVEL_SANDBOX" ] ||
+       [ "$(stat -c %u -- "$CHROME_DEVEL_SANDBOX")" != 0 ] ||
+       [ "$(stat -c %a -- "$CHROME_DEVEL_SANDBOX")" != 4755 ]; then
+        fail 'MAGENTA_TV_SANDBOX_HELPER_INVALID'; exit 73
+    fi
+    namespace_sandbox=0
+fi
+if [ "$namespace_sandbox" -eq 1 ]; then set -- --disable-setuid-sandbox "$@"; fi
+# Never retry with --no-sandbox or disable renderer/namespace/seccomp isolation.
+if [ "${SteamGamepadUI:-}" = 1 ] || [ -n "${GAMESCOPE_WAYLAND_DISPLAY:-}" ]; then
+    set -- --fullscreen "$@"
+fi
+export MAGENTA_TV_LAUNCHER_RESTART=1
+restarted=0
+child=
+interrupted=0
+stop_signal=TERM
+forward_term() { interrupted=143; stop_signal=TERM; [ -z "$child" ] || kill -TERM "$child" 2>/dev/null || true; }
+forward_int() { interrupted=130; stop_signal=INT; [ -z "$child" ] || kill -INT "$child" 2>/dev/null || true; }
+trap forward_term TERM
+trap forward_int INT
+while :; do
+    [ "$interrupted" -eq 0 ] || exit "$interrupted"
+    status=0
+    "$RUNTIME" "$APP" --ozone-platform="$backend" "$@" 2>> "$log" &
+    child=$!
+    if [ "$interrupted" -ne 0 ]; then kill -s "$stop_signal" "$child" 2>/dev/null || true; fi
+    wait "$child" || status=$?
+    if [ "$interrupted" -ne 0 ]; then
+        wait "$child" 2>/dev/null || true
+        exit "$interrupted"
+    fi
+    child=
+    [ "$status" -eq 75 ] || break
+    if [ "$restarted" -eq 1 ]; then
+        fail 'MAGENTA_TV_COMPONENT_RESTART_LIMIT: Playback preparation still requires a restart. Close the app and check its setup status.'
+        exit 75
+    fi
+    restarted=1
+    printf '%s\n' 'MAGENTA_TV_COMPONENT_RESTART: Starting a new process after component preparation.' >> "$log"
+done
+trap - TERM INT
+if [ "$status" -ne 0 ]; then
+    fail "MAGENTA_TV_STARTUP_FAILED: exit $status. See the private startup.log in your XDG state directory."
+    if LC_ALL=C grep -Eiq 'No usable sandbox|SUID sandbox helper|Failed to move to new namespace|unprivileged_userns|Operation not permitted.*namespace' "$log"; then
+        fail 'MAGENTA_TV_SANDBOX_UNAVAILABLE: Chromium user namespaces must be supported by this Linux session. The sandbox was not disabled.'
+    fi
+fi
+exit "$status"

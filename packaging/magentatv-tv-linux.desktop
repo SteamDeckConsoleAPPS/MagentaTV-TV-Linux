@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MagentaTV for Linux
+Comment=Original MagentaTV television interface for Linux
+Exec=magentatv-tv-linux
+Icon=magentatv-tv-linux
+Categories=AudioVideo;Video;TV;
+Terminal=false
+StartupWMClass=magentatv-tv-linux
