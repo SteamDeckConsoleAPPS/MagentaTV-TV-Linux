@@ -1,0 +1,81 @@
+name: Publish QR fix preview 2
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/release-preview-2.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: magentatv-preview-2-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out the reviewed QR fix
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 83dd19d4042e36258ba3b0f8baf9a2efbb5b5776
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Check immutable release destination
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == SteamDeckConsoleAPPS/MagentaTV-TV-Linux ]]
+          [[ $(node -p 'require("./package.json").version') == 0.1.0-preview.2 ]]
+          if gh release view v0.1.0-preview.2 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to overwrite it.' >&2
+            exit 73
+          fi
+      - name: Retrieve the existing generic provider archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/distribution-inputs
+          base=https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.1
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' "$base/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz" -o build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' "$base/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz" -o build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz
+          printf '%s\n' '187dd0a791d0450f729fa6759fbc439aa69ba6026e40a69d0af37be4d323c82f  build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz' '785a189415b5dcf02eff8e6d5f7a91a0adea4ee1dc7dcaea96fec069eca6181f  build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz' | sha256sum --check --strict
+      - name: Run host and packaging tests
+        run: npm test
+      - name: Build with pinned tooling and material validation
+        env:
+          SOURCE_REVISION: 83dd19d4042e36258ba3b0f8baf9a2efbb5b5776
+          SOURCE_DATE_EPOCH: '0'
+        run: npm run build:appimage
+      - name: Verify the release set
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum --check --strict MagentaTV-TV-Linux-0.1.0-preview.2-x86_64-SHA256SUMS
+          [[ $(find . -maxdepth 1 -type f | wc -l) == 7 ]]
+      - name: Publish new prerelease without changing existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > build/release-notes.md <<'NOTES'
+          Fixes the empty QR-code area in the first AppImage preview. The composed request adapters now keep QR initialization and polling in the existing authentication transport instead of routing them through playback.
+
+          The QR change passed regression tests against the actual extracted AppImage preload. A separate fresh-profile graphical check of the reviewed source showed a visible QR canvas and an HTTP 200 initialization response. Account linking and playback in this CI-built package still require normal user testing on Steam Deck.
+
+          The TV frontend and Linux runtime are included. Sign in with your own account; no profile, cookies, account tokens, television provisioning, CDM binary or protected media are included. Playback-component preparation may restart the app once on first launch.
+
+          Keep Proton/Wine compatibility disabled for this native Linux AppImage. Compare the download against the accompanying SHA-256 file. Existing app data is preserved; no profile reset is needed for this fix.
+
+          Reviewed source: `83dd19d4042e36258ba3b0f8baf9a2efbb5b5776`. All runtime, provider and build-tool downloads are checked against the pinned material manifests. Physical Steam Deck verification, complete channel coverage and long-session stability remain pending.
+          NOTES
+          gh release create v0.1.0-preview.2 dist/* --repo "$GITHUB_REPOSITORY" --target 83dd19d4042e36258ba3b0f8baf9a2efbb5b5776 --title 'MagentaTV for Linux 0.1.0-preview.2 — QR sign-in fix' --notes-file build/release-notes.md --prerelease --latest=false
