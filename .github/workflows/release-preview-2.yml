@@ -47,12 +47,22 @@ jobs:
           curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' "$base/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz" -o build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz
           curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' "$base/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz" -o build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz
           printf '%s\n' '187dd0a791d0450f729fa6759fbc439aa69ba6026e40a69d0af37be4d323c82f  build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-generic-frontend.tar.xz' '785a189415b5dcf02eff8e6d5f7a91a0adea4ee1dc7dcaea96fec069eca6181f  build/distribution-inputs/MagentaTV-TV-Linux-1.35.5-anonymous-config.tar.xz' | sha256sum --check --strict
+      - name: Retrieve pinned public AppImage build tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/ci-tools
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage -o build/ci-tools/appimagetool-x86_64.AppImage
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 180 --proto '=https' https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64 -o build/ci-tools/runtime-x86_64
+          printf '%s\n' 'e8c1169c4af66c3184d7ee110713d4be04befe671fa358e2c1591ee840553b03  build/ci-tools/appimagetool-x86_64.AppImage' '617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46  build/ci-tools/runtime-x86_64' | sha256sum --check --strict
       - name: Run host and packaging tests
         run: npm test
       - name: Build with pinned tooling and material validation
         env:
           SOURCE_REVISION: 83dd19d4042e36258ba3b0f8baf9a2efbb5b5776
           SOURCE_DATE_EPOCH: '0'
+          APPIMAGETOOL_PATH: ${{ github.workspace }}/build/ci-tools/appimagetool-x86_64.AppImage
+          APPIMAGE_RUNTIME_PATH: ${{ github.workspace }}/build/ci-tools/runtime-x86_64
         run: npm run build:appimage
       - name: Verify the release set
         shell: bash
