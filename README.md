@@ -7,8 +7,10 @@ The original MagentaTV / COSMOTE TV television interface in an independent Linux
 [Ελληνικά](README.el.md) · [All apps](https://github.com/SteamDeckConsoleAPPS) · [Releases](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases) · [Components and notices](packaging/NOTICE.md)
 
 <!-- release-status:start -->
-**AppImage:** [Download 0.1.0-preview.1](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/tag/v0.1.0-preview.1) · [Linux x86_64 AppImage](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.1/MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage). The TV frontend and Linux runtime are included; no television import is required. The release includes build information, material manifests, component sources/notices and SHA-256 checksums.
+**AppImage:** [Download 0.1.0-preview.2](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/tag/v0.1.0-preview.2) · [Linux x86_64 AppImage](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.2/MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage). The TV frontend and Linux runtime are included; no television import is required. The release includes build information, material manifests, component sources/notices and SHA-256 checksums.
 <!-- release-status:end -->
+
+**QR fix:** Preview.2 corrects the empty QR-code area in Preview.1. Open the new AppImage directly; existing application data is preserved and no account reset is needed. Physical Steam Deck verification of the corrected package is pending.
 
 ## Features
 
@@ -33,7 +35,7 @@ These retained captures show the welcome and sign-in views. They do not depict t
 
 The package targets **Linux x86_64** and includes its TV interface and Linux runtime. On first launch, an internet connection is needed to prepare the official playback component. The component is downloaded into private application storage; it is not embedded in the release. A valid MagentaTV / COSMOTE TV account and access to the selected content are required.
 
-1. Download `MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage` and compare its SHA-256 with the accompanying checksum file.
+1. Download `MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage` and compare its SHA-256 with the accompanying checksum file.
 2. In Desktop Mode, make the file executable in Properties → Permissions, then open it.
 3. Allow first-run component preparation to finish. The app may restart once automatically.
 4. Use the normal sign-in screen, approve its QR/device code on your own device, and choose your profile.
@@ -42,7 +44,7 @@ The package targets **Linux x86_64** and includes its TV interface and Linux run
 If FUSE is unavailable, launch through the extraction fallback:
 
 ```sh
-./MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage --appimage-extract-and-run
+./MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage --appimage-extract-and-run
 ```
 
 [Steam Deck setup and troubleshooting](packaging/STEAM-DECK.md). The Chromium sandbox remains enabled; the package does not change system sandbox settings.
@@ -61,7 +63,7 @@ Direct physical Steam Deck input and touch coverage still need device testing. A
 
 ## Validation and limits
 
-The development integration has confirmed normal sign-in, profile selection and live video with sound. The public host preserves the working v3 auth/player modules and bundles hash-verified frontend resources. The exact mounted AppImage reached the original Welcome screen with a fresh profile in an isolated graphical test using an existing administrator-owned sandbox helper. This confirms packaged startup, not account linking or live playback in that exact build.
+The development integration has confirmed normal sign-in, profile selection and live video with sound. The public host preserves the working v3 auth/player modules and bundles hash-verified frontend resources. The exact mounted AppImage reached the original Welcome screen with a fresh profile in an isolated graphical test using an existing administrator-owned sandbox helper. The QR fix also passed request-routing regression tests against the actual extracted package preload. A separate fresh-profile graphical check of the reviewed build confirmed a visible QR canvas and successful initialization. Account linking and live playback in the corrected final package still require user testing.
 
 The default launcher uses Chromium’s namespace sandbox. That default path and physical Steam Deck use still need validation; the app never retries with the sandbox disabled. The optional helper is not installed or modified by the app.
 
