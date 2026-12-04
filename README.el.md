@@ -7,8 +7,10 @@
 [English](README.md) · [Όλα τα apps](https://github.com/SteamDeckConsoleAPPS) · [Releases](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases) · [Συστατικά και άδειες](packaging/NOTICE.md)
 
 <!-- release-status:start -->
-**AppImage:** [Λήψη 0.1.0-preview.1](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/tag/v0.1.0-preview.1) · [AppImage Linux x86_64](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.1/MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage). Το TV frontend και το Linux runtime περιλαμβάνονται, χωρίς εισαγωγή αρχείων από τηλεόραση. Το release παρέχει στοιχεία build, manifests υλικών, πηγές/γνωστοποιήσεις συστατικών και SHA-256 checksums.
+**AppImage:** [Λήψη 0.1.0-preview.2](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/tag/v0.1.0-preview.2) · [AppImage Linux x86_64](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.2/MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage). Το TV frontend και το Linux runtime περιλαμβάνονται, χωρίς εισαγωγή αρχείων από τηλεόραση. Το release παρέχει στοιχεία build, manifests υλικών, πηγές/γνωστοποιήσεις συστατικών και SHA-256 checksums.
 <!-- release-status:end -->
+
+**Διόρθωση QR:** Η Preview.2 διορθώνει τον κενό χώρο QR της Preview.1. Άνοιξε απευθείας το νέο AppImage· τα υπάρχοντα δεδομένα διατηρούνται και δεν χρειάζεται διαγραφή λογαριασμού ή προφίλ. Εκκρεμεί επιβεβαίωση του διορθωμένου πακέτου σε πραγματικό Steam Deck.
 
 ## Δυνατότητες
 
@@ -33,7 +35,7 @@
 
 Το πακέτο προορίζεται για **Linux x86_64** και περιλαμβάνει το TV interface και το Linux runtime. Η πρώτη εκκίνηση χρειάζεται σύνδεση στο διαδίκτυο για την προετοιμασία του επίσημου playback component. Το component κατεβαίνει στον ιδιωτικό χώρο της εφαρμογής και δεν ενσωματώνεται στο release. Χρειάζονται κανονικός λογαριασμός MagentaTV / COSMOTE TV και πρόσβαση στο επιλεγμένο περιεχόμενο.
 
-1. Κατέβασε το `MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage` και σύγκρινε το SHA-256 με το συνοδευτικό checksum αρχείο.
+1. Κατέβασε το `MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage` και σύγκρινε το SHA-256 με το συνοδευτικό checksum αρχείο.
 2. Στο Desktop Mode, κάνε το αρχείο εκτελέσιμο από Ιδιότητες → Δικαιώματα και άνοιξέ το.
 3. Περίμενε να ολοκληρωθεί η αρχική προετοιμασία. Η εφαρμογή μπορεί να επανεκκινηθεί μία φορά αυτόματα.
 4. Χρησιμοποίησε την κανονική οθόνη σύνδεσης, ενέκρινε το QR/device code στη δική σου συσκευή και διάλεξε προφίλ.
@@ -42,7 +44,7 @@
 Αν δεν υπάρχει FUSE, χρησιμοποίησε την εναλλακτική εκτέλεση με εξαγωγή:
 
 ```sh
-./MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage --appimage-extract-and-run
+./MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage --appimage-extract-and-run
 ```
 
 [Οδηγίες Steam Deck και αντιμετώπιση προβλημάτων](packaging/STEAM-DECK.md). Το Chromium sandbox παραμένει ενεργό και το πακέτο δεν αλλάζει τις ρυθμίσεις sandbox του συστήματος.
@@ -61,7 +63,7 @@
 
 ## Έλεγχοι και όρια
 
-Στη development υλοποίηση επιβεβαιώθηκαν κανονική σύνδεση, επιλογή προφίλ και live βίντεο με ήχο. Ο δημόσιος host διατηρεί τα λειτουργικά v3 auth/player modules και ενσωματώνει frontend πόρους ελεγμένους με hashes. Το ίδιο το προσαρτημένο AppImage έφτασε στην αυθεντική οθόνη Welcome με νέο προφίλ, σε απομονωμένη γραφική δοκιμή με υπάρχον sandbox helper που ανήκει στον διαχειριστή. Αυτό επιβεβαιώνει την εκκίνηση του πακέτου, όχι σύνδεση λογαριασμού ή live αναπαραγωγή σε αυτό το συγκεκριμένο build.
+Στη development υλοποίηση επιβεβαιώθηκαν κανονική σύνδεση, επιλογή προφίλ και live βίντεο με ήχο. Ο δημόσιος host διατηρεί τα λειτουργικά v3 auth/player modules και ενσωματώνει frontend πόρους ελεγμένους με hashes. Το ίδιο το προσαρτημένο AppImage έφτασε στην αυθεντική οθόνη Welcome με νέο προφίλ, σε απομονωμένη γραφική δοκιμή με υπάρχον sandbox helper που ανήκει στον διαχειριστή. Η διόρθωση QR πέρασε επίσης ελέγχους δρομολόγησης πάνω στο πραγματικό preload που εξήχθη από το πακέτο. Ξεχωριστός γραφικός έλεγχος του ελεγμένου build με καθαρό προφίλ επιβεβαίωσε ορατό QR και επιτυχή αρχικοποίηση. Η σύνδεση λογαριασμού και η live αναπαραγωγή στο διορθωμένο τελικό πακέτο χρειάζονται ακόμη δοκιμή από χρήστη.
 
 Ο launcher χρησιμοποιεί από προεπιλογή το namespace sandbox του Chromium. Αυτή η προεπιλεγμένη διαδρομή και το πραγματικό Steam Deck χρειάζονται ακόμη δοκιμή· η εφαρμογή δεν επαναλαμβάνει την εκκίνηση με απενεργοποιημένο sandbox. Ο προαιρετικός helper δεν εγκαθίσταται ούτε τροποποιείται από την εφαρμογή.
 
