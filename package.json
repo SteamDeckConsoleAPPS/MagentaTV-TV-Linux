@@ -1,6 +1,6 @@
 {
   "name": "magentatv-tv-linux",
-  "version": "0.1.0-preview.1",
+  "version": "0.1.0-preview.2",
   "private": true,
   "description": "Original MagentaTV television interface in an independent Linux host",
   "main": "src/main.cjs",

@@ -18,7 +18,7 @@ const authPolicy = require('./auth-policy.cjs');
 const authTransport = require('./auth-transport.cjs');
 const { appendAuthStage } = require('./auth-shape.cjs');
 const { adaptIndexHtml } = require('./index-adapter.cjs');
-const VERSION = '0.1.0-preview.1';
+const VERSION = '0.1.0-preview.2';
 const REQUIRED = ['main.cjs', 'materials.cjs', 'provider-materials.json', 'storage.cjs', 'window.html',
   'preload.cjs', 'gamepad-input.cjs', 'auth-policy.cjs', 'auth-transport.cjs', 'auth-shape.cjs', 'session-fetch.cjs',
   'index-adapter.cjs', 'playback-runtime.cjs', 'playback-session-policy.cjs', 'playback-policy.cjs', 'playback-transport.cjs',

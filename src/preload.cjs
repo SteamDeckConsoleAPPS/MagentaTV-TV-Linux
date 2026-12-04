@@ -87,6 +87,10 @@ contextBridge.executeInMainWorld({func:function installPlaybackProxy(){
  const sourceUrls=new WeakMap();
  function target(value,method){
   try{const u=new URL(String(value),location.href);if(u.protocol!=='https:'||u.username||u.password||u.port)return null;
+   // The earlier authentication adapter owns the original QR reads. Mapping
+   // them here first would hide their source URL from that adapter.
+   if(method==='GET'&&u.origin==='https://account.cosmote.gr'&&
+    ((u.pathname==='/o/login-service/qr'&&!u.search&&!u.hash)||u.pathname==='/user-login'))return null;
    if(u.origin==='https://mwapi-prod.cosmotetvott.gr'){
     // Existing exact metadata/auth adapter owns these requests. A playback POST
     // is still authorized only by the main process's learned original link.
