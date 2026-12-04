@@ -3,7 +3,7 @@
 This Linux x86_64 preview bundles its playback runtime. It does not need Wine
 or Proton. Physical Steam Deck operation remains unverified until tested.
 
-1. Download `MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage` from this
+1. Download `MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage` from this
    repository's GitHub Releases. Compare its SHA-256 with the accompanying
    `-SHA256SUMS` file.
 2. In Desktop Mode, make the downloaded file executable in Properties →
@@ -23,7 +23,7 @@ trackpad behavior also need device testing.
 If the file does not open, run from Konsole with the actual download path:
 
 ```sh
-APPIMAGE_EXTRACT_AND_RUN=1 "$HOME/Downloads/MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage" --check
+APPIMAGE_EXTRACT_AND_RUN=1 "$HOME/Downloads/MagentaTV-TV-Linux-0.1.0-preview.2-x86_64.AppImage" --check
 ```
 
 A successful check confirms host files only. To try the graphical application
@@ -38,3 +38,9 @@ the sandbox. No system configuration is modified by this preview.
 Please report Desktop/Gaming Mode, exact failure code, whether QR linking
 completes, selected content type (live or on demand), and picture/sound results.
 Do not post account credentials, pairing codes, cookies or raw DRM diagnostics.
+
+## Empty QR area in Preview.1
+
+Use Preview.2 or newer. Preview.1 sent QR initialization and polling through the playback transport instead of the existing authentication transport. Preview.2 corrects that adapter ordering. Open the new AppImage directly; do not delete the application profile as a workaround. Keep Proton/Wine compatibility disabled.
+
+The corrected preload passed the actual packaged-source routing regression tests, and an isolated fresh-profile graphical check showed a visible QR canvas. Physical Steam Deck account linking and playback still need user verification.
