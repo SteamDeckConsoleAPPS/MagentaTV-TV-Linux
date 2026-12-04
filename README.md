@@ -1,59 +1,90 @@
 # MagentaTV / COSMOTE TV for Linux
 
-The original MagentaTV / COSMOTE TV television experience in a Linux interoperability host.
+The original MagentaTV / COSMOTE TV television interface in an independent Linux app for Steam Machine, Steam Deck and other Linux handheld gaming consoles.
 
-**Working Linux playback.** QR account linking, profile selection, catalogue navigation and live television have been tested with picture and sound. The working local integration is preserved while autonomous AppImage packaging is completed.
+**Working Linux playback.** Normal QR account linking, profile selection, catalogue navigation and live television have been confirmed with picture and sound in the development integration. The standalone AppImage now bundles the television frontend and Linux playback runtime; validation of the final package remains separate.
 
-[Ελληνικά](README.el.md) · [All apps](https://github.com/SteamDeckConsoleAPPS) · [Releases](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases)
+[Ελληνικά](README.el.md) · [All apps](https://github.com/SteamDeckConsoleAPPS) · [Releases](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases) · [Components and notices](packaging/NOTICE.md)
 
 <!-- release-status:start -->
-**AppImage: autonomous packaging in progress.** Local playback works. The standalone package is being assembled with the required television frontend; a verified downloadable image will be linked here after publication.
+**AppImage:** [Download 0.1.0-preview.1](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/tag/v0.1.0-preview.1) · [Linux x86_64 AppImage](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux/releases/download/v0.1.0-preview.1/MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage). The TV frontend and Linux runtime are included; no television import is required. The release includes build information, material manifests, component sources/notices and SHA-256 checksums.
 <!-- release-status:end -->
 
 ## Features
 
-- Original television frontend and provider-controlled account linking.
-- Normal profile selection, signed-in catalogue and live television in the checked development integration.
-- Owned compatibility adapters for unavailable TV services and player/session transport.
-- Linux window/fullscreen work kept separate from the provider’s interface.
-- No distributed account, copied television identity or media-license material.
+- Original television screens, catalogue and normal provider-controlled sign-in.
+- Bundled generic frontend, anonymous configuration and native Linux playback runtime: no television or manual frontend import is needed.
+- Official playback-component preparation on first launch, with one automatic process restart when required.
+- Dedicated private application profile; sign in with your own account. No browser session, television identity or account data is imported.
+- Preserved working auth, player and concurrency/session adapters, including normal playback-session cleanup on exit.
+- Resizable window, proportional TV layout, F11 fullscreen and automatic fullscreen in Steam Gaming Mode.
+- Controller input bridge for standard gamepads, alongside the provider interface’s keyboard and mouse controls.
+- Chromium sandbox, context isolation, bounded diagnostics and normal TLS verification.
 
 ## Screenshots
 
 <table>
-<tr><td width="50%"><img src="docs/screenshots/magenta-tv-welcome.png" alt="Original MagentaTV welcome — earlier UI capture." width="480" /><br />Original MagentaTV welcome — earlier UI capture.</td><td width="50%"><img src="docs/screenshots/magenta-tv-login-empty.png" alt="Original Telekom ID sign-in view with empty fields." width="480" /><br />Original Telekom ID sign-in view with empty fields.</td></tr>
+<tr><td width="50%"><img src="docs/screenshots/magenta-tv-welcome.png" alt="Original MagentaTV television welcome screen." width="480" /><br />Original television welcome screen.</td><td width="50%"><img src="docs/screenshots/magenta-tv-login-empty.png" alt="Original Telekom ID sign-in view with empty fields." width="480" /><br />Telekom ID sign-in with empty fields.</td></tr>
 </table>
 
-## Try on Steam Deck / Linux
+These retained captures show the welcome and sign-in views. They do not depict the later confirmed live-playback session.
 
-An autonomous AppImage is not available yet. The local working integration needs provider frontend resources whose public acquisition or distribution route remains unresolved. The planned package will include automatic setup; no manual frontend import is proposed. When a package is published, add it to Steam as a native Linux non-Steam game, **without Proton**, and sign in through the provider’s interface.
+## Run on Steam Deck / Linux
 
-If FUSE is unavailable, `--appimage-extract-and-run` is the fallback for supporting AppImages. Keep sandboxing enabled. Each app, build and handheld needs its own physical-device test; a development-PC playback result is a separate milestone.
+The package targets **Linux x86_64** and includes its TV interface and Linux runtime. On first launch, an internet connection is needed to prepare the official playback component. The component is downloaded into private application storage; it is not embedded in the release. A valid MagentaTV / COSMOTE TV account and access to the selected content are required.
+
+1. Download `MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage` and compare its SHA-256 with the accompanying checksum file.
+2. In Desktop Mode, make the file executable in Properties → Permissions, then open it.
+3. Allow first-run component preparation to finish. The app may restart once automatically.
+4. Use the normal sign-in screen, approve its QR/device code on your own device, and choose your profile.
+5. Add the AppImage to Steam as a non-Steam game. Keep compatibility tools disabled: this app runs **without Proton or Wine**.
+
+If FUSE is unavailable, launch through the extraction fallback:
+
+```sh
+./MagentaTV-TV-Linux-0.1.0-preview.1-x86_64.AppImage --appimage-extract-and-run
+```
+
+[Steam Deck setup and troubleshooting](packaging/STEAM-DECK.md). The Chromium sandbox remains enabled; the package does not change system sandbox settings.
 
 ## Controls
 
-Use the original interface with keyboard/mouse. Controller mappings and physical handheld input need validation with the final portable host.
+| Input | Action |
+| --- | --- |
+| D-pad / left stick | Move through the TV interface |
+| A / Enter | Select |
+| B | Back |
+| F11 | Toggle fullscreen |
+| Mouse / trackpad | Use the original interface’s pointer controls |
+
+Direct physical Steam Deck input and touch coverage still need device testing. A Steam Input keyboard layout is an alternative when a controller is not exposed as a standard gamepad.
 
 ## Validation and limits
 
-These screenshots document the earlier welcome/sign-in checkpoint; they do not show the later working playback session. Live playback and channel switching were investigated in the local integration. The complete channel/VOD catalogue, long sessions and physical handheld operation still need repeatable coverage. Autonomous packaging remains pending a suitable licensed distribution or official public acquisition route for the required frontend resources.
+The development integration has confirmed normal sign-in, profile selection and live video with sound. The public host preserves the working v3 auth/player modules and bundles hash-verified frontend resources. The exact mounted AppImage reached the original Welcome screen with a fresh profile in an isolated graphical test using an existing administrator-owned sandbox helper. This confirms packaged startup, not account linking or live playback in that exact build.
+
+The default launcher uses Chromium’s namespace sandbox. That default path and physical Steam Deck use still need validation; the app never retries with the sandbox disabled. The optional helper is not installed or modified by the app.
+
+Physical Steam Deck operation, complete channel/VOD coverage, long sessions and 4K remain unverified for this package. The service retains control of subscriptions, device limits and media licenses.
 
 [Findings and retained checkpoints](docs/FINDINGS.md) · [Evidence manifest](research/manifest.json)
 
 <details>
 <summary>Source development</summary>
 
-The repository retains owned adapters, inspection tools and tests. The working development host and distributable acquisition flow must be treated separately.
+The repository contains the owned Linux host, compatibility adapters, tests and packaging instructions. Generic provider material archives are separate release assets and are also staged inside the AppImage. The manifest in `src/provider-materials.json` pins every included frontend/configuration file; the builder accepts only the matching archives.
 
 ```sh
-node --test test/*.test.cjs
-python3 -m unittest discover -s tools -p 'test_*.py'
+npm test
+npm run build:appimage
 ```
 
-Do not commit original television packages, recovered provider code, application credentials, account state or raw diagnostics.
+Building requires the pinned runtime/tooling and the two matching generic material archives documented by the packaging scripts. Keep account profiles, cookies, pairing data, television provisioning, CDM files and raw diagnostics out of Git and release artifacts.
 
 </details>
 
 ## License and credits
 
-Owned host, tools and documentation: [MIT](LICENSE), SteamDeckConsoleAPPS contributors. MagentaTV / COSMOTE TV for Linux, its interface, service and content belong to their respective owners. This independent project is unaffiliated with the provider. Original packages, proprietary frontend resources, account data and DRM material are not distributed.
+Owned Linux host, tools and documentation: [MIT](LICENSE), SteamDeckConsoleAPPS contributors. The bundled generic provider frontend, branding, fonts and third-party libraries retain their original copyright and license notices; the host’s MIT license does not apply to them. See [component and vendor notices](packaging/NOTICE.md).
+
+MagentaTV / COSMOTE TV, its interface, service and content belong to their respective owners. This independent project is unaffiliated with the provider. No account data, television provisioning, CDM binary or protected media is distributed.
